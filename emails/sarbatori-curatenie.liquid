@@ -20,7 +20,7 @@
      → Stoc de scutece. Card: reducerea în % (dacă are) sau „★ Favorit”
      (peste 50 de recenzii), poză, brand, titlu, nota cu stele, preț
      vechi tăiat + preț cu butonul pătrat cu iconița de coș (adaugă în
-     coș, ca pe site), „Economisești X lei”.
+     coș, ca pe site).
   4. Butoane spre toate produsele fiecărui brand.
   5. „Sărbători fericite!” + text + buton roșu + notă + covor de fulgi.
 
@@ -51,7 +51,6 @@
 
 {%- assign sx_fav_lbl   = "Favorit" -%}       {%- comment -%} eticheta pentru produsele fără reducere cu peste 50 de recenzii {%- endcomment -%}
 {%- assign sx_fav_min   = 50 -%}
-{%- assign sx_save_lbl  = "Economisești" -%}
 {%- assign sx_card_cta  = "Adaugă în coș" -%}
 {%- assign sx_currency  = "lei" -%}
 {%- assign sx_title_max = 38 -%}
@@ -322,7 +321,6 @@ Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1
                   <td valign="top" style="vertical-align:top;padding:7px 4px 0 0;text-align:left;"><div class="sx-price" style="height:22px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:17px;line-height:22px;font-weight:800;color:{% if sx_oc > sx_nc %}{{ sx_red }}{% else %}{{ sx_text }}{% endif %};">{{ sx_pf[0] }} {{ sx_currency }}</div></td>
                   <td class="sx-cta-td" width="36" valign="top" align="right" style="width:36px;vertical-align:top;text-align:right;font-size:0;line-height:0;"><a class="sx-cta" href="{{ sx_add }}" target="_blank" title="{{ sx_card_cta }}" style="display:inline-block;width:36px;height:36px;line-height:36px;background-color:{{ sx_card_btn }};border-radius:10px;text-align:center;font-size:0;text-decoration:none;"><img class="sx-cta-ic" src="{{ sx_img_cart }}" width="20" height="20" alt="{{ sx_card_cta }}" style="display:inline-block;vertical-align:middle;width:20px;height:20px;border:0;outline:none;text-decoration:none;"></a></td>
                 </tr></table>
-                <div style="margin-top:2px;height:16px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:11px;line-height:16px;font-weight:700;color:{{ sx_teal_dark }};">{% if sx_sc > 0 %}{{ sx_save_lbl }} {{ sx_pf[2] }} {{ sx_currency }}{% else %}<span style="color:#FFFFFF;">{{ sx_save_lbl }}</span>{% endif %}</div>
               </div>
             </div>
           </div>
