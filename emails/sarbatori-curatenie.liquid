@@ -158,7 +158,7 @@ Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1
     .sx-imgbox { height: 116px !important; }
     .sx-img { max-height: 116px !important; }
     .sx-price { font-size: 15px !important; }
-    .sx-cta { width: 34px !important; height: 34px !important; line-height: 34px !important; }
+    .sx-cta { padding: 7px !important; }
     .sx-cta-td { width: 34px !important; }
     .sx-btn-main { font-size: 14px !important; padding: 15px 24px 15px 28px !important; }
   }
@@ -319,7 +319,7 @@ Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1
                 <div style="margin-top:6px;height:15px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:12px;line-height:15px;font-weight:400;color:#8A9095;">{% if sx_oc > sx_nc %}<span style="text-decoration:line-through;">{{ sx_pf[1] }} {{ sx_currency }}</span>{% else %}<span style="color:#FFFFFF;">{{ sx_pf[0] }} {{ sx_currency }}</span>{% endif %}</div>
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
                   <td valign="top" style="vertical-align:top;padding:7px 4px 0 0;text-align:left;"><div class="sx-price" style="height:22px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:17px;line-height:22px;font-weight:800;color:{% if sx_oc > sx_nc %}{{ sx_red }}{% else %}{{ sx_text }}{% endif %};">{{ sx_pf[0] }} {{ sx_currency }}</div></td>
-                  <td class="sx-cta-td" width="36" valign="top" align="right" style="width:36px;vertical-align:top;text-align:right;font-size:0;line-height:0;"><a class="sx-cta" href="{{ sx_add }}" target="_blank" title="{{ sx_card_cta }}" style="display:inline-block;width:36px;height:36px;line-height:36px;background-color:{{ sx_card_btn }};border-radius:10px;text-align:center;font-size:0;text-decoration:none;"><img class="sx-cta-ic" src="{{ sx_img_cart }}" width="20" height="20" alt="{{ sx_card_cta }}" style="display:inline-block;vertical-align:middle;width:20px;height:20px;border:0;outline:none;text-decoration:none;"></a></td>
+                  <td class="sx-cta-td" width="36" valign="top" align="right" style="width:36px;vertical-align:top;text-align:right;font-size:0;line-height:0;"><a class="sx-cta" href="{{ sx_add }}" target="_blank" title="{{ sx_card_cta }}" style="display:inline-block;padding:8px;background-color:{{ sx_card_btn }};border-radius:10px;font-size:0;line-height:0;text-decoration:none;"><img class="sx-cta-ic" src="{{ sx_img_cart }}" width="20" height="20" alt="{{ sx_card_cta }}" style="display:block;width:20px;height:20px;border:0;outline:none;text-decoration:none;"></a></td>
                 </tr></table>
               </div>
             </div>
