@@ -77,7 +77,9 @@
 {%- assign sx_text      = "#06404D" -%}           {%- comment -%} textele de pe turcoaz {%- endcomment -%}
 {%- assign sx_red       = "#C8102E" -%}           {%- comment -%} roșul fundițelor {%- endcomment -%}
 {%- assign sx_teal_dark = "#0A8597" -%}
-{%- assign sx_btn       = "#06404D" -%}           {%- comment -%} butonul din card și eticheta Favorit {%- endcomment -%}
+{%- assign sx_btn       = "#06404D" -%}           {%- comment -%} eticheta Favorit {%- endcomment -%}
+{%- assign sx_card_btn  = "#00BCC5" -%}           {%- comment -%} butonul „Adaugă în coș” (culoarea Smartino) {%- endcomment -%}
+{%- assign sx_plus      = "#B91F27" -%}           {%- comment -%} plusul din buton {%- endcomment -%}
 {%- assign sx_ink       = "#111418" -%}
 {%- assign sx_star      = "#F5A623" -%}
 {%- assign sx_font      = "'Poppins', Arial, Helvetica, sans-serif" -%}
@@ -316,8 +318,8 @@ Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1
                 <div class="sx-price" style="height:22px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:17px;line-height:22px;font-weight:800;color:{% if sx_oc > sx_nc %}{{ sx_red }}{% else %}{{ sx_text }}{% endif %};">{{ sx_pf[0] }} {{ sx_currency }}</div>
                 <div style="height:16px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:11px;line-height:16px;font-weight:700;color:{{ sx_teal_dark }};">{% if sx_sc > 0 %}{{ sx_save_lbl }} {{ sx_pf[2] }} {{ sx_currency }}{% else %}<span style="color:#FFFFFF;">{{ sx_save_lbl }}</span>{% endif %}</div>
                 <div style="padding-top:8px;">
-                  <div style="background-color:{{ sx_btn }};border-radius:999px;text-align:center;overflow:hidden;">
-                    <a class="sx-cta" href="{{ sx_add }}" target="_blank" style="display:block;padding:10px 6px;font-family:{{ sx_font }};font-size:13px;line-height:17px;font-weight:700;color:#FFFFFF;text-decoration:none;white-space:nowrap;"><span style="font-family:Arial,Helvetica,sans-serif;color:#FF6B7D;">+</span>&nbsp;{{ sx_card_cta }}</a>
+                  <div style="background-color:{{ sx_card_btn }};border-radius:999px;text-align:center;overflow:hidden;">
+                    <a class="sx-cta" href="{{ sx_add }}" target="_blank" style="display:block;padding:10px 6px;font-family:{{ sx_font }};font-size:13px;line-height:17px;font-weight:700;color:#FFFFFF;text-decoration:none;white-space:nowrap;"><span style="font-family:Arial,Helvetica,sans-serif;font-weight:700;color:{{ sx_plus }};">+</span>&nbsp;{{ sx_card_cta }}</a>
                   </div>
                 </div>
               </div>
