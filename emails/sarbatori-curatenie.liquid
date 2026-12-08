@@ -1,0 +1,359 @@
+{%- comment -%}
+=====================================================================
+  EMAIL „SĂRBĂTORILE SE APROPIE” — SMARTINO SHOP
+  (curățenie înainte de musafiri + stoc de scutece pentru zilele libere)
+---------------------------------------------------------------------
+  Fundal negru, accente turcoaz #00BBC5, vișiniu #B91F27 și auriu.
+  1. Pastilă „Pregătiri de sărbători” + titlu „Sărbătorile se apropie. /
+     Casa ta e pregătită?” + text.
+  2. „Lista de sărbători”: 4 bife (curățenie, bucătărie, scutece,
+     cadouri). La cadouri: linkuri spre periuțe JTF și cosmetice coreene.
+  3. 3 secțiuni, câte 6 produse (3 pe rând desktop, 2 pe rând mobil):
+     Curățenie generală (Parex, Sleepy Easy Clean) → Bucătăria de
+     sărbători (Macromax, Papia, Scrub Daddy) → Stoc de scutece.
+     Card: reducerea în % (dacă are) sau „★ Favorit” (peste 50 de
+     recenzii), poză, brand, titlu, nota cu stele, preț vechi tăiat +
+     preț, „Economisești X lei” (calculat singur), „+ Adaugă în coș”.
+  4. „Toate produsele de la”: Parex · Sleepy Easy Clean · Macromax ·
+     Papia · Scrub Daddy.
+  5. Bandă „Comandă din timp…” + buton turcoaz + notă.
+
+  BUTONUL „ADAUGĂ ÎN COȘ” = smartinoshop.ro/cart/add?id=ID&quantity=1
+  (pune produsul în coș și deschide coșul).
+
+  Produsele sunt cele mai vândute din fiecare brand/categorie (ordonarea
+  „cele mai vândute” de pe site). Prețurile, notele și recenziile sunt
+  cele de pe smartinoshop.ro din 8 decembrie 2026.
+=====================================================================
+{%- endcomment -%}
+
+{%- comment -%} ===== 1. SETĂRI ===== {%- endcomment -%}
+{%- assign sx_shop      = "https://smartinoshop.ro" -%}
+{%- assign sx_pill      = "Pregătiri de sărbători" -%}
+{%- assign sx_title_1   = "Sărbătorile se apropie." -%}
+{%- assign sx_title_2   = "Casa ta e&nbsp;pregătită?" -%}   {%- comment -%} rândul colorat {%- endcomment -%}
+{%- assign sx_intro     = "Vin musafirii, mesele în familie și zilele libere. Fă-ți din timp stocul de produse de curățenie și de scutece, ca să te bucuri de sărbători fără&nbsp;griji." -%}
+
+{%- comment -%} Lista de sărbători: text | text mic (ultimul rând are linkurile spre cadouri) {%- endcomment -%}
+{%- assign sx_list_title = "Lista de sărbători" -%}
+{%- assign sx_list      = "Curățenie generală înainte de musafiri|Parex · Sleepy Easy Clean##Bucătăria pregătită pentru cozonaci și sarmale|Macromax · Papia · Scrub Daddy##Stoc de scutece pentru zilele libere|Sleepy · Magics · Actual" -%}
+{%- assign sx_gift_title = "Cadouri pentru cei dragi" -%}
+{%- assign sx_gift_1    = "Periuțe electrice JTF" -%}
+{%- assign sx_gift_1_url = "https://smartinoshop.ro/collections/jtf-periute-de-dinti-electrice" -%}
+{%- assign sx_gift_2    = "cosmetice coreene" -%}
+{%- assign sx_gift_2_url = "https://smartinoshop.ro/collections/cosmetice-coreene" -%}
+
+{%- assign sx_fav_lbl   = "Favorit" -%}       {%- comment -%} eticheta pentru produsele fără reducere cu peste 50 de recenzii {%- endcomment -%}
+{%- assign sx_fav_min   = 50 -%}
+{%- assign sx_save_lbl  = "Economisești" -%}
+{%- assign sx_card_cta  = "Adaugă în coș" -%}
+{%- assign sx_currency  = "lei" -%}
+{%- assign sx_title_max = 38 -%}
+
+{%- comment -%} Branduri: nume | link {%- endcomment -%}
+{%- assign sx_brands_title = "Toate produsele de la brandurile tale preferate" -%}
+{%- assign sx_brands    = "Parex|https://smartinoshop.ro/collections/vendors?q=Parex##Sleepy Easy Clean|https://smartinoshop.ro/collections/servetele-umede-multisuprafete##Macromax|https://smartinoshop.ro/collections/produse-macromax##Papia|https://smartinoshop.ro/collections/vendors?q=PAPIA##Scrub Daddy|https://smartinoshop.ro/collections/scrub-daddy" -%}
+
+{%- assign sx_end_text  = "Comandă din timp, ca totul să ajungă acasă <strong>înainte de sărbători</strong>." -%}
+{%- assign sx_cta_text  = "Vezi toate produsele" -%}
+{%- assign sx_cta_url   = "https://smartinoshop.ro" -%}
+{%- assign sx_note      = "Prețurile sunt cele afișate pe smartinoshop.ro la 8 decembrie 2026 și pot varia în funcție de stoc și de oferte. Prețul final este cel afișat în coș." -%}
+
+{%- comment -%} Culori și font {%- endcomment -%}
+{%- assign sx_bg        = "#000000" -%}           {%- comment -%} fundalul emailului {%- endcomment -%}
+{%- assign sx_head      = "#FFFFFF" -%}           {%- comment -%} titluri {%- endcomment -%}
+{%- assign sx_teal      = "#00BBC5" -%}           {%- comment -%} accent turcoaz {%- endcomment -%}
+{%- assign sx_wine      = "#B91F27" -%}           {%- comment -%} accent vișiniu {%- endcomment -%}
+{%- assign sx_gold      = "#F2C14E" -%}           {%- comment -%} steluțele de sărbători {%- endcomment -%}
+{%- assign sx_muted     = "#B4B9BB" -%}           {%- comment -%} textele de pe negru {%- endcomment -%}
+{%- assign sx_tile      = "#141617" -%}           {%- comment -%} casetele {%- endcomment -%}
+{%- assign sx_tile_line = "#1D3B3E" -%}
+{%- assign sx_teal_dark = "#00808A" -%}
+{%- assign sx_btn       = "#000000" -%}           {%- comment -%} butonul din card și eticheta Favorit {%- endcomment -%}
+{%- assign sx_ink       = "#111418" -%}
+{%- assign sx_line      = "#DDE4E6" -%}
+{%- assign sx_star      = "#F5A623" -%}
+{%- assign sx_font      = "'Poppins', Arial, Helvetica, sans-serif" -%}
+
+{%- comment -%}
+  ===== 2. SECȚIUNI =====
+  Primul rând: Titlu secțiune | Descriere scurtă
+  Apoi câte un produs pe bloc, separate prin ##
+     Brand | Titlu | URL imagine | URL produs | ID variantă | preț | preț vechi | nota | nr. recenzii
+  Prețurile și nota cu punct (ex. 24.99 și 4.9). Prețul vechi, nota și
+  recenziile pot rămâne goale. În texte NU folosi |.
+{%- endcomment -%}
+{%- capture sx_sec_1 -%}
+Curățenie generală | Casa strălucește până vin musafirii, cu Parex și Sleepy Easy&nbsp;Clean.
+##
+Parex | Mop Parex + 10 șervețele umede | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/pacheteparex_13.png?v=1787923296&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/mop-cu-prindere-rapida-parex-10-%C8%99erve%C8%9Bele-umede-pentru-cura%C8%9Bare | 56335346073981 | 84.90 |  | 5.0 | 198
+##
+Parex | Mop Parex + 3x lavete Easy Clean | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/4_ef0c1a85-70a3-4f94-96b7-a2e8da2d8a4a.png?v=1787923568&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pachet-promo-mop-cu-prindere-rapida-parex-lavete-umede-pentru-curatare-pardoseli-sleepy-easy-clean-mix | 57529958826365 | 166.99 |  | 5.0 | 14
+##
+Sleepy Easy Clean | 12x Șervețele Easy Clean, 100 buc | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/PACHETPROMOEASYCLEAN12BUC.png?v=1701998513&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pachet-promo-12-x-servetele-umede-sleepy-easy-clean-multisuprafete-100-buc | 47252069876007 | 254.99 | 300.00 | 4.9 | 759
+##
+Sleepy Easy Clean | 3x Lavete pardoseli Easy Clean | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/Cadou_6.png?v=1715795711&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pachet-promo-3-x-lavete-umede-pentru-curatare-pardoseli-sleepy-easy-clean-50-buc | 48414063329575 | 78.50 | 87.00 | 5.0 | 89
+##
+Sleepy Easy Clean | Easy Clean Bucătărie/Baie 3+3 | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/90909.png?v=1768852863&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pachet-promo-4-sleepy-easy-clean-bucatarie-4-baie-cu-spuma-activa | 57705566372221 | 127.44 | 149.94 | 4.9 | 18
+##
+Sleepy Easy Clean | Șervețele Easy Clean Bleach | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/bleach.jpg?v=1790923418&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/servetele-umede-sleepy-easyclean-bleach-additive-100-buc | 46950086279463 | 24.99 |  | 4.9 | 759
+{%- endcapture -%}
+
+{%- capture sx_sec_2 -%}
+Bucătăria de sărbători | Pentru cozonaci, sarmale și tot ce rămâne după&nbsp;masă.
+##
+Macromax | Hârtie de copt Macromax, 16 foi | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/precutbakingpaper16pcs.png?v=1731685225&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/hartie-de-copt-pre-taiata-macromax-16buc | 53552987406717 | 11.89 | 14.80 | 5.0 | 1
+##
+Macromax | Pungi congelator Macromax, 50 buc | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/freezerbagslarge50pcs.png?v=1728478537&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pungi-pentru-frigider-congelator-macromax-large-30x45cm-50-buc | 49235083788583 | 11.94 | 13.94 | 5.0 | 4
+##
+Macromax | Saci menajeri Macromax, 50 L | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/drawstringtrashbagsdaisyscented50llarge.png?v=1728475435&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/saci-menajeri-cu-%C8%99nur-macromax-medium-50l-chamomile-10-buc | 49235012583719 | 8.70 | 9.90 | 5.0 | 2
+##
+Papia | Prosop de hârtie Papia, 250 buc | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/3_987c2cc2-46dc-483a-8348-d289f428ebd1.png?v=1778241866&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/papia-home-prosop-cu-dispozitiv-de-agatare-250-buc | 58072331583869 | 21.17 |  | 5.0 | 3
+##
+Papia | Hârtie igienică Papia, 32 role | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/9_137f4415-16da-4406-9116-861007869072.png?v=1773145429&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/hartie-igienica-papia-parfume-32-role-3-straturi | 57916626960765 | 53.89 |  |  |
+##
+Scrub Daddy | Pastă Scrub Daddy Tangerine Clean | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/Pasta-de-curatat-universala-TANGERINE-CLEAN-cu-ingrediente-naturale-si-parfum-de-portocala-500g-5999546883787.jpg?v=1742832203&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pasta-de-curatat-universala-tangerine-clean-500g-scrub-daddy | 55591665303933 | 22.90 |  | 4.7 | 6
+{%- endcapture -%}
+
+{%- capture sx_sec_3 -%}
+Stoc de scutece | Ca să nu rămâi fără în zilele&nbsp;libere.
+##
+Magics | Scutece-chilot Magics Pyjama, L | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/Lmagicspyjamapants1-1210-01YouthPantsnohandle11-15pcsNAH300x415_1.png?v=1710763910&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/magics-pyjama-pants-night-l-27-57-kg-12-buc | 47822200766759 | 34.99 | 37.49 | 5.0 | 72
+##
+Sleepy | Scutece Sleepy Natural, mărimea 7 | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/nr7-32_d9206a19-edf1-404b-aa15-2274feea9301.jpg?v=1790766684&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/scutece-sleepy-natural-ultra-sensitive-double-marime-7-xxlarge-20-30kg-32-bucati | 46771608256807 | 49.99 | 61.00 | 5.0 | 610
+##
+Sleepy | 2x Scutece-chilot Sleepy, mărimea 6 | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/3X_2_54e6b949-e6c2-470f-9b72-819039de8715.png?v=1796216113&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pachet-promo-2x-scutece-chilotel-pentru-bebelu%C8%99i-sleepy-natural-double-jumbo-6-xlarge | 48367666135335 | 98.78 | 103.98 | 4.9 | 58
+##
+Sleepy | 3x Scutece Sleepy Natural, mărimea 4 | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/3X_5.jpg?v=1796204609&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pachet-promo-3x-sleepy-natural-ultra-sensitive-double-marime-4-maxi | 48367496724775 | 146.97 |  | 4.9 | 60
+##
+Actual | Scutece adulți Actual Double, L | https://cdn.shopify.com/s/files/1/0834/0688/1063/products/scutece-textil-incontinenta-adulti-actual-double-marime-m-85-125-cm-30-bucati-copie-76-1173.jpg?v=1695812965&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/scutece-textil-incontinenta-adulti-actual-double-marime-l-100-150-cm-30-bucati | 46771588071719 | 85.86 | 101.01 | 4.9 | 240
+##
+Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1/0834/0688/1063/products/paturici-absorbante-pentru-pat-adult-actual-double-90x180-cm-30-bucati-copie-72-1243.jpg?v=1695812975&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/aleze-protectii-pentru-pat-adult-actual-double-90x60-cm-30-bucati | 46771591479591 | 33.99 | 74.97 | 4.9 | 240
+{%- endcapture -%}
+
+{%- assign sx_sections   = sx_sec_1 | append: "===" | append: sx_sec_2 | append: "===" | append: sx_sec_3 | split: "===" -%}
+{%- assign sx_list_rows  = sx_list | split: "##" -%}
+{%- assign sx_brand_list = sx_brands | split: "##" -%}
+
+{%- comment -%} ===== 3. ȘABLON (nu e nevoie să modifici mai jos) ===== {%- endcomment -%}
+<!--[if !mso]><!-->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<!--<![endif]-->
+<style>
+  @media only screen and (max-width: 480px) {
+    .sx-wrap { padding-left: 12px !important; padding-right: 12px !important; }
+    .sx-h1 { font-size: 26px !important; line-height: 34px !important; }
+    .sx-box { padding-left: 16px !important; padding-right: 16px !important; }
+    .sx-col { width: 50% !important; max-width: 50% !important; }
+    .sx-card { padding: 8px !important; }
+    .sx-imgbox { height: 116px !important; }
+    .sx-img { max-height: 116px !important; }
+    .sx-price { font-size: 15px !important; }
+    .sx-cta { font-size: 12px !important; padding: 9px 2px !important; }
+    .sx-btn-main { font-size: 14px !important; padding: 15px 24px 15px 28px !important; }
+  }
+  @media only screen and (max-width: 350px) {
+    .sx-h1 { font-size: 23px !important; line-height: 30px !important; }
+    .sx-stars { font-size: 11px !important; letter-spacing: 0 !important; }
+    .sx-title { font-size: 11.5px !important; line-height: 17px !important; height: 34px !important; }
+  }
+</style>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{{ sx_bg }}" style="background-color:{{ sx_bg }};">
+  {%- comment -%} --- intro --- {%- endcomment %}
+  <tr>
+    <td class="sx-wrap" align="center" style="padding:30px 16px 0 16px;text-align:center;">
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:16px;letter-spacing:10px;color:{{ sx_gold }};">&#10022;&nbsp;&#10022;&nbsp;&#10022;</div>
+      <div style="padding-top:12px;font-size:0;line-height:0;"><span style="display:inline-block;background-color:{{ sx_wine }};border-radius:999px;padding:7px 16px;font-family:{{ sx_font }};font-size:12px;line-height:14px;font-weight:800;letter-spacing:1.2px;color:#FFFFFF;text-transform:uppercase;">{{ sx_pill | upcase }}</span></div>
+      <div class="sx-h1" style="padding-top:16px;font-family:{{ sx_font }};font-size:30px;line-height:38px;font-weight:800;color:{{ sx_head }};">{{ sx_title_1 }}<br><span style="color:{{ sx_teal }};">{{ sx_title_2 }}</span></div>
+      <div style="padding-top:12px;font-size:0;line-height:0;"><div style="display:inline-block;max-width:470px;vertical-align:top;font-family:{{ sx_font }};font-size:15px;line-height:23px;font-weight:400;color:{{ sx_muted }};">{{ sx_intro }}</div></div>
+    </td>
+  </tr>
+  {%- comment -%} --- lista de sărbători --- {%- endcomment %}
+  <tr>
+    <td class="sx-wrap" align="center" style="padding:22px 16px 0 16px;text-align:center;font-size:0;line-height:0;">
+      <!--[if mso]><table role="presentation" width="528" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
+      <div style="display:inline-block;width:100%;max-width:528px;vertical-align:top;text-align:left;">
+        <div class="sx-box" style="background-color:{{ sx_tile }};border:1px solid {{ sx_tile_line }};border-radius:20px;padding:18px 22px 6px 22px;">
+          <div style="padding-bottom:12px;font-family:{{ sx_font }};font-size:12px;line-height:16px;font-weight:800;letter-spacing:1.5px;color:{{ sx_gold }};text-transform:uppercase;">&#9733;&nbsp; {{ sx_list_title | upcase }}</div>
+          {%- for sx_r in sx_list_rows -%}
+            {%- unless sx_r contains "|" -%}{%- continue -%}{%- endunless -%}
+            {%- assign sx_rp = sx_r | split: "|" %}
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td width="36" valign="top" style="width:36px;vertical-align:top;padding:0 0 12px 0;"><div style="width:24px;height:24px;border-radius:12px;background-color:{{ sx_teal }};text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:24px;font-weight:700;color:#000000;">&#10003;</div></td>
+            <td valign="top" style="vertical-align:top;padding:0 0 12px 0;text-align:left;">
+              <div style="font-family:{{ sx_font }};font-size:14px;line-height:20px;font-weight:700;color:#FFFFFF;">{{ sx_rp[0] | strip }}</div>
+              <div style="font-family:{{ sx_font }};font-size:12px;line-height:18px;font-weight:400;color:{{ sx_muted }};">{{ sx_rp[1] | strip }}</div>
+            </td>
+          </tr></table>
+          {%- endfor %}
+          {%- if sx_gift_title != "" %}
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td width="36" valign="top" style="width:36px;vertical-align:top;padding:0 0 12px 0;"><div style="width:24px;height:24px;border-radius:12px;background-color:{{ sx_teal }};text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:24px;font-weight:700;color:#000000;">&#10003;</div></td>
+            <td valign="top" style="vertical-align:top;padding:0 0 12px 0;text-align:left;">
+              <div style="font-family:{{ sx_font }};font-size:14px;line-height:20px;font-weight:700;color:#FFFFFF;">{{ sx_gift_title }}</div>
+              <div style="font-family:{{ sx_font }};font-size:12px;line-height:18px;font-weight:400;color:{{ sx_muted }};"><a href="{{ sx_gift_1_url }}" target="_blank" style="color:{{ sx_teal }};text-decoration:underline;line-height:inherit;">{{ sx_gift_1 }}</a> și <a href="{{ sx_gift_2_url }}" target="_blank" style="color:{{ sx_teal }};text-decoration:underline;line-height:inherit;">{{ sx_gift_2 }}</a></div>
+            </td>
+          </tr></table>
+          {%- endif %}
+        </div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </td>
+  </tr>
+  {%- comment -%} --- secțiunile cu produse --- {%- endcomment -%}
+  {%- for sx_s in sx_sections -%}
+    {%- assign sx_parts = sx_s | split: "##" -%}
+    {%- if sx_parts.size < 2 -%}{%- continue -%}{%- endif -%}
+    {%- assign sx_hdr  = sx_parts[0] | append: " | " | split: "|" -%}
+    {%- assign sx_name = sx_hdr[0] | strip -%}
+    {%- assign sx_desc = sx_hdr[1] | strip %}
+  <tr>
+    <td class="sx-wrap" align="center" style="padding:34px 16px 0 16px;text-align:center;">
+      <div style="font-family:{{ sx_font }};font-size:22px;line-height:28px;font-weight:800;color:{{ sx_head }};"><span style="display:inline-block;width:5px;height:20px;background-color:{{ sx_teal }};border-radius:3px;vertical-align:-2px;">&nbsp;</span>&nbsp; {{ sx_name }}</div>
+      <div style="padding-top:2px;font-family:{{ sx_font }};font-size:14px;line-height:20px;font-weight:400;color:{{ sx_muted }};">{{ sx_desc }}</div>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="padding:10px 10px 0 10px;text-align:center;font-size:0;line-height:0;">
+      <!--[if mso]><table role="presentation" width="540" cellpadding="0" cellspacing="0" border="0" align="center"><tr><![endif]-->
+      <div style="display:inline-block;width:100%;max-width:540px;vertical-align:top;font-size:0;line-height:0;text-align:center;">
+        {%- assign sx_n = 0 -%}
+        {%- for sx_item in sx_parts offset:1 -%}
+          {%- unless sx_item contains "|" -%}{%- continue -%}{%- endunless -%}
+          {%- assign sx_f      = sx_item | append: " | | | " | split: "|" -%}
+          {%- assign sx_brand  = sx_f[0] | strip | escape -%}
+          {%- assign sx_title2 = sx_f[1] | strip -%}
+          {%- if sx_title2.size > sx_title_max -%}
+            {%- assign sx_cut   = sx_title2 | slice: 0, sx_title_max -%}
+            {%- assign sx_next  = sx_title2 | slice: sx_title_max, 1 -%}
+            {%- assign sx_last  = sx_cut | slice: -1 -%}
+            {%- if sx_next == " " or sx_last == " " -%}
+              {%- assign sx_title2 = sx_cut | strip -%}
+            {%- else -%}
+              {%- assign sx_words = sx_cut | split: " " -%}
+              {%- assign sx_title2 = "" -%}
+              {%- for sx_w in sx_words -%}
+                {%- unless forloop.last -%}{%- assign sx_title2 = sx_title2 | append: sx_w | append: " " -%}{%- endunless -%}
+              {%- endfor -%}
+              {%- assign sx_title2 = sx_title2 | strip -%}
+            {%- endif -%}
+            {%- assign sx_lc = sx_title2 | slice: -1 -%}
+            {%- if sx_lc == "+" or sx_lc == "," or sx_lc == "-" or sx_lc == "–" or sx_lc == ":" or sx_lc == "(" -%}
+              {%- assign sx_len    = sx_title2.size | minus: 1 -%}
+              {%- assign sx_title2 = sx_title2 | slice: 0, sx_len | strip -%}
+            {%- endif -%}
+            {%- if sx_title2 == "" -%}{%- assign sx_title2 = sx_cut -%}{%- endif -%}
+            {%- assign sx_title2 = sx_title2 | append: "…" -%}
+          {%- endif -%}
+          {%- assign sx_title2 = sx_title2 | escape -%}
+          {%- assign sx_alt    = sx_f[1] | strip | escape -%}
+          {%- assign sx_img    = sx_f[2] | strip -%}
+          {%- assign sx_purl   = sx_f[3] | strip -%}
+          {%- assign sx_vid    = sx_f[4] | strip -%}
+          {%- assign sx_nc     = sx_f[5] | strip | times: 100 | round -%}
+          {%- assign sx_oc     = sx_f[6] | strip | times: 100 | round -%}
+          {%- assign sx_rate   = sx_f[7] | strip -%}
+          {%- assign sx_revs   = sx_f[8] | strip -%}
+          {%- assign sx_revn   = sx_revs | plus: 0 -%}
+          {%- assign sx_sc     = 0 -%}
+          {%- assign sx_badge  = "" -%}
+          {%- if sx_oc > sx_nc -%}
+            {%- assign sx_sc    = sx_oc | minus: sx_nc -%}
+            {%- assign sx_pct   = sx_sc | times: 100.0 | divided_by: sx_oc | round -%}
+            {%- assign sx_badge = "-" | append: sx_pct | append: "%" -%}
+          {%- endif -%}
+          {%- comment -%} formatare prețuri: 15999 → 159,99 ; 434673 → 4.346,73 {%- endcomment -%}
+          {%- assign sx_fmt_in  = sx_nc | append: "~" | append: sx_oc | append: "~" | append: sx_sc | split: "~" -%}
+          {%- assign sx_fmt_out = "" -%}
+          {%- for sx_v in sx_fmt_in -%}
+            {%- assign sx_c  = sx_v | plus: 0 -%}
+            {%- assign sx_i  = sx_c | divided_by: 100 | floor -%}
+            {%- assign sx_d  = sx_c | modulo: 100 -%}
+            {%- if sx_d < 10 -%}{%- assign sx_ds = sx_d | prepend: "0" -%}{%- else -%}{%- assign sx_ds = sx_d | append: "" -%}{%- endif -%}
+            {%- if sx_i >= 1000 -%}
+              {%- assign sx_th = sx_i | divided_by: 1000 | floor -%}
+              {%- assign sx_r  = sx_i | modulo: 1000 -%}
+              {%- if sx_r < 10 -%}{%- assign sx_rs = sx_r | prepend: "00" -%}{%- elsif sx_r < 100 -%}{%- assign sx_rs = sx_r | prepend: "0" -%}{%- else -%}{%- assign sx_rs = sx_r | append: "" -%}{%- endif -%}
+              {%- assign sx_is = sx_th | append: "." | append: sx_rs -%}
+            {%- else -%}
+              {%- assign sx_is = sx_i | append: "" -%}
+            {%- endif -%}
+            {%- assign sx_fmt_out = sx_fmt_out | append: sx_is | append: "," | append: sx_ds | append: "~" -%}
+          {%- endfor -%}
+          {%- assign sx_pf = sx_fmt_out | split: "~" -%}
+          {%- assign sx_full = 0 -%}
+          {%- if sx_rate != "" -%}{%- assign sx_full = sx_rate | plus: 0 | round -%}{%- endif -%}
+          {%- assign sx_rate_txt = sx_rate | replace: ".", "," -%}
+          {%- assign sx_add = sx_shop | append: "/cart/add?id=" | append: sx_vid | append: "&quantity=1" -%}
+          {%- assign sx_n   = sx_n | plus: 1 -%}
+          {%- assign sx_mod = sx_n | modulo: 3 -%}
+          {%- if sx_n > 1 and sx_mod == 1 -%}<!--[if mso]></tr><tr><![endif]-->{%- endif -%}
+          <!--[if mso]><td width="172" valign="top"><![endif]-->
+          <div class="sx-col" style="display:inline-block;width:100%;max-width:170px;vertical-align:top;font-size:14px;line-height:20px;text-align:left;">
+            <div style="padding:6px;">
+              <div class="sx-card" style="background-color:#FFFFFF;border:1px solid {{ sx_line }};border-radius:16px;padding:10px;">
+                <div style="height:22px;overflow:hidden;font-size:0;line-height:0;">{% if sx_badge != "" %}<span style="display:inline-block;background-color:{{ sx_wine }};border-radius:7px;padding:3px 8px;font-family:{{ sx_font }};font-size:13px;line-height:16px;font-weight:800;color:#FFFFFF;white-space:nowrap;">{{ sx_badge }}</span>{% elsif sx_revn >= sx_fav_min %}<span style="display:inline-block;background-color:{{ sx_btn }};border-radius:7px;padding:3px 8px;font-family:{{ sx_font }};font-size:11px;line-height:16px;font-weight:800;letter-spacing:0.5px;color:#FFFFFF;white-space:nowrap;text-transform:uppercase;"><span style="font-family:Arial,Helvetica,sans-serif;color:{{ sx_teal }};">&#9733;</span> {{ sx_fav_lbl | upcase }}</span>{% endif %}</div>
+                <div class="sx-imgbox" style="margin-top:4px;height:124px;text-align:center;font-size:0;line-height:0;">
+                  <a href="{{ sx_purl }}" target="_blank" style="text-decoration:none;"><img class="sx-img" src="{{ sx_img }}" width="124" alt="{{ sx_alt }}" style="display:inline-block;vertical-align:middle;width:auto;height:auto;max-width:100%;max-height:124px;border:0;outline:none;text-decoration:none;"></a>
+                </div>
+                <div class="sx-brand" style="margin-top:8px;height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-family:{{ sx_font }};font-size:11px;line-height:15px;font-weight:700;color:{{ sx_teal_dark }};">{{ sx_brand }}</div>
+                <div class="sx-title" style="margin-top:2px;height:36px;overflow:hidden;font-family:{{ sx_font }};font-size:12.5px;line-height:18px;font-weight:600;color:{{ sx_ink }};"><a href="{{ sx_purl }}" target="_blank" style="color:{{ sx_ink }};text-decoration:none;line-height:inherit;">{{ sx_title2 }}</a></div>
+                <div style="margin-top:5px;height:16px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:12px;line-height:16px;font-weight:400;color:#5F676C;">{% if sx_full > 0 %}<span class="sx-stars" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:1px;color:{{ sx_star }};">{% for sx_st in (1..5) %}{% if sx_st <= sx_full %}&#9733;{% else %}<span style="color:#D3D9DB;">&#9733;</span>{% endif %}{% endfor %}</span>&nbsp;<span style="font-weight:700;color:{{ sx_ink }};">{{ sx_rate_txt }}</span>{% if sx_revs != "" %} ({{ sx_revs }}){% endif %}{% else %}&nbsp;{% endif %}</div>
+                <div style="padding-top:6px;white-space:nowrap;font-family:{{ sx_font }};font-size:12px;line-height:15px;font-weight:400;color:#8A9095;">{% if sx_oc > sx_nc %}<span style="text-decoration:line-through;">{{ sx_pf[1] }} {{ sx_currency }}</span>{% else %}&nbsp;{% endif %}</div>
+                <div class="sx-price" style="white-space:nowrap;font-family:{{ sx_font }};font-size:17px;line-height:22px;font-weight:800;color:{% if sx_oc > sx_nc %}{{ sx_wine }}{% else %}{{ sx_ink }}{% endif %};">{{ sx_pf[0] }} {{ sx_currency }}</div>
+                <div style="height:16px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:11px;line-height:16px;font-weight:700;color:{{ sx_teal_dark }};">{% if sx_sc > 0 %}{{ sx_save_lbl }} {{ sx_pf[2] }} {{ sx_currency }}{% else %}&nbsp;{% endif %}</div>
+                <div style="padding-top:8px;">
+                  <div style="background-color:{{ sx_btn }};border-radius:999px;text-align:center;overflow:hidden;">
+                    <a class="sx-cta" href="{{ sx_add }}" target="_blank" style="display:block;padding:10px 6px;font-family:{{ sx_font }};font-size:13px;line-height:17px;font-weight:700;color:#FFFFFF;text-decoration:none;white-space:nowrap;"><span style="font-family:Arial,Helvetica,sans-serif;color:{{ sx_teal }};">+</span>&nbsp;{{ sx_card_cta }}</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--[if mso]></td><![endif]-->
+        {%- endfor -%}
+      </div>
+      <!--[if mso]></tr></table><![endif]-->
+    </td>
+  </tr>
+  {%- endfor %}
+  {%- comment -%} --- branduri --- {%- endcomment %}
+  <tr>
+    <td class="sx-wrap" align="center" style="padding:34px 16px 0 16px;text-align:center;">
+      <div style="font-family:{{ sx_font }};font-size:14px;line-height:20px;font-weight:700;color:{{ sx_head }};">{{ sx_brands_title }}</div>
+      <div style="padding-top:10px;font-size:0;line-height:0;">
+        {%- for sx_b in sx_brand_list -%}
+          {%- unless sx_b contains "|" -%}{%- continue -%}{%- endunless -%}
+          {%- assign sx_bp = sx_b | split: "|" -%}
+        <a href="{{ sx_bp[1] | strip }}" target="_blank" style="display:inline-block;margin:0 3px 8px 3px;background-color:{{ sx_tile }};border:1px solid {{ sx_teal }};border-radius:999px;padding:8px 14px;font-family:{{ sx_font }};font-size:13px;line-height:16px;font-weight:700;color:#FFFFFF;text-decoration:none;white-space:nowrap;">{{ sx_bp[0] | strip }}</a>
+        {%- endfor -%}
+      </div>
+    </td>
+  </tr>
+  {%- comment -%} --- final --- {%- endcomment %}
+  <tr>
+    <td class="sx-wrap" align="center" style="padding:22px 16px 0 16px;text-align:center;font-size:0;line-height:0;">
+      <!--[if mso]><table role="presentation" width="528" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
+      <div style="display:inline-block;width:100%;max-width:528px;vertical-align:top;text-align:center;">
+        <div style="background-color:{{ sx_tile }};border:1px solid {{ sx_wine }};border-radius:999px;padding:12px 18px;font-family:{{ sx_font }};font-size:14px;line-height:20px;font-weight:400;color:#FFFFFF;">{{ sx_end_text }}</div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="padding:22px 12px 0 12px;text-align:center;">
+      <!--[if mso]>
+      <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{ sx_cta_url }}" style="height:52px;v-text-anchor:middle;width:300px;" arcsize="50%" stroke="f" fillcolor="{{ sx_teal }}">
+        <w:anchorlock/>
+        <center style="color:#000000;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;letter-spacing:1px;">{{ sx_cta_text | upcase }}&nbsp;&nbsp;&#8594;</center>
+      </v:roundrect>
+      <![endif]-->
+      <!--[if !mso]><!-->
+      <a class="sx-btn-main" href="{{ sx_cta_url }}" target="_blank" style="display:inline-block;background-color:{{ sx_teal }};border-radius:999px;padding:16px 30px 16px 34px;font-family:{{ sx_font }};font-size:15px;line-height:20px;font-weight:800;letter-spacing:1px;color:#000000;text-decoration:none;text-transform:uppercase;">{{ sx_cta_text | upcase }}&nbsp;&nbsp;<span style="font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:20px;font-weight:700;color:#000000;">&#8594;</span></a>
+      <!--<![endif]-->
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="padding:16px 24px 32px 24px;text-align:center;font-family:{{ sx_font }};font-size:12px;line-height:18px;font-weight:400;color:#8E9396;">{{ sx_note }}</td>
+  </tr>
+</table>
