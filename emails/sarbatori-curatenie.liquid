@@ -4,6 +4,9 @@
   (curățenie înainte de musafiri + stoc de scutece pentru zilele libere)
 ---------------------------------------------------------------------
   Fundal negru, accente turcoaz #00BBC5, vișiniu #B91F27 și auriu.
+  Decor de iarnă făcut din cod (fără imagini): globuri agățate sus,
+  fulgi de zăpadă, iar la final troiene cu brad și cadouri, urarea
+  „Sărbători fericite!” și butonul pe zăpadă.
   1. Pastilă „Pregătiri de sărbători” + titlu „Sărbătorile se apropie. /
      Casa ta e pregătită?” + text.
   2. „Lista de sărbători”: 4 bife (curățenie, bucătărie, scutece,
@@ -16,7 +19,8 @@
      preț, „Economisești X lei” (calculat singur), „+ Adaugă în coș”.
   4. „Toate produsele de la”: Parex · Sleepy Easy Clean · Macromax ·
      Papia · Scrub Daddy.
-  5. Bandă „Comandă din timp…” + buton turcoaz + notă.
+  5. Zăpadă cu brad și cadouri, „Sărbători fericite!”, „Comandă din
+     timp…”, buton turcoaz și notă, pe fundal alb (zăpadă).
 
   BUTONUL „ADAUGĂ ÎN COȘ” = smartinoshop.ro/cart/add?id=ID&quantity=1
   (pune produsul în coș și deschide coșul).
@@ -54,6 +58,7 @@
 {%- assign sx_brands_title = "Toate produsele de la brandurile tale preferate" -%}
 {%- assign sx_brands    = "Parex|https://smartinoshop.ro/collections/vendors?q=Parex##Sleepy Easy Clean|https://smartinoshop.ro/collections/servetele-umede-multisuprafete##Macromax|https://smartinoshop.ro/collections/produse-macromax##Papia|https://smartinoshop.ro/collections/vendors?q=PAPIA##Scrub Daddy|https://smartinoshop.ro/collections/scrub-daddy" -%}
 
+{%- assign sx_greeting  = "Sărbători fericite!" -%}
 {%- assign sx_end_text  = "Comandă din timp, ca totul să ajungă acasă <strong>înainte de sărbători</strong>." -%}
 {%- assign sx_cta_text  = "Vezi toate produsele" -%}
 {%- assign sx_cta_url   = "https://smartinoshop.ro" -%}
@@ -74,6 +79,16 @@
 {%- assign sx_line      = "#DDE4E6" -%}
 {%- assign sx_star      = "#F5A623" -%}
 {%- assign sx_font      = "'Poppins', Arial, Helvetica, sans-serif" -%}
+
+{%- comment -%} Decor de iarnă {%- endcomment -%}
+{%- comment -%} Globurile de sus: lungimea sforii | diametrul | culoarea {%- endcomment -%}
+{%- assign sx_balls     = "14|22|#B91F27##38|28|#00BBC5##6|18|#F2C14E##26|30|#B91F27##44|20|#FFFFFF##18|26|#00BBC5##32|22|#F2C14E##8|26|#B91F27##36|24|#00BBC5" -%}
+{%- comment -%} Fulgii: mărime | cât de jos | opacitate {%- endcomment -%}
+{%- assign sx_flakes    = "13|10|0.45##20|0|0.9##12|16|0.55##17|4|0.8##11|14|0.5##22|2|0.95##14|9|0.6" -%}
+{%- assign sx_flake_c   = "#D6F3F6" -%}
+{%- assign sx_snow      = "#FFFFFF" -%}           {%- comment -%} zăpada de jos {%- endcomment -%}
+{%- assign sx_tree      = "#17844B" -%}
+{%- assign sx_trunk     = "#7A4A2A" -%}
 
 {%- comment -%}
   ===== 2. SECȚIUNI =====
@@ -134,6 +149,8 @@ Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1
 {%- assign sx_sections   = sx_sec_1 | append: "===" | append: sx_sec_2 | append: "===" | append: sx_sec_3 | split: "===" -%}
 {%- assign sx_list_rows  = sx_list | split: "##" -%}
 {%- assign sx_brand_list = sx_brands | split: "##" -%}
+{%- assign sx_ball_list  = sx_balls | split: "##" -%}
+{%- assign sx_flake_list = sx_flakes | split: "##" -%}
 
 {%- comment -%} ===== 3. ȘABLON (nu e nevoie să modifici mai jos) ===== {%- endcomment -%}
 <!--[if !mso]><!-->
@@ -161,10 +178,33 @@ Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{{ sx_bg }}" style="background-color:{{ sx_bg }};">
   {%- comment -%} --- intro --- {%- endcomment %}
   <tr>
-    <td class="sx-wrap" align="center" style="padding:30px 16px 0 16px;text-align:center;">
-      <div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:16px;letter-spacing:10px;color:{{ sx_gold }};">&#10022;&nbsp;&#10022;&nbsp;&#10022;</div>
-      <div style="padding-top:12px;font-size:0;line-height:0;"><span style="display:inline-block;background-color:{{ sx_wine }};border-radius:999px;padding:7px 16px;font-family:{{ sx_font }};font-size:12px;line-height:14px;font-weight:800;letter-spacing:1.2px;color:#FFFFFF;text-transform:uppercase;">{{ sx_pill | upcase }}</span></div>
-      <div class="sx-h1" style="padding-top:16px;font-family:{{ sx_font }};font-size:30px;line-height:38px;font-weight:800;color:{{ sx_head }};">{{ sx_title_1 }}<br><span style="color:{{ sx_teal }};">{{ sx_title_2 }}</span></div>
+    <td class="sx-wrap" align="center" style="padding:0 16px 0 16px;text-align:center;">
+      {%- comment -%} globuri agățate {%- endcomment %}
+      <div style="border-top:3px dotted {{ sx_gold }};font-size:0;line-height:0;text-align:center;">
+        {%- for sx_o in sx_ball_list -%}
+          {%- unless sx_o contains "|" -%}{%- continue -%}{%- endunless -%}
+          {%- assign sx_op = sx_o | split: "|" -%}
+          {%- assign sx_d  = sx_op[1] | strip | plus: 0 -%}
+          {%- assign sx_hl = sx_d | divided_by: 4 -%}
+          {%- assign sx_hm = sx_d | divided_by: 5 %}
+        <div style="display:inline-block;width:11.11%;vertical-align:top;text-align:center;font-size:0;line-height:0;">
+          <div style="font-size:0;line-height:0;text-align:center;"><span style="display:inline-block;width:1px;height:{{ sx_op[0] | strip }}px;background-color:#6E7476;"></span></div>
+          <div style="font-size:0;line-height:0;text-align:center;"><span style="display:inline-block;width:8px;height:5px;background-color:{{ sx_gold }};border-radius:2px 2px 0 0;"></span></div>
+          <div style="font-size:0;line-height:0;text-align:center;"><span style="display:inline-block;width:{{ sx_d }}px;height:{{ sx_d }}px;border-radius:50%;background-color:{{ sx_op[2] | strip }};text-align:left;vertical-align:top;"><span style="display:inline-block;width:{{ sx_hl }}px;height:{{ sx_hl }}px;border-radius:50%;background-color:#FFFFFF;opacity:0.5;margin:{{ sx_hm }}px 0 0 {{ sx_hm }}px;"></span></span></div>
+        </div>
+        {%- endfor %}
+      </div>
+      {%- comment -%} fulgi {%- endcomment %}
+      <div style="padding-top:4px;font-size:0;line-height:0;text-align:center;">
+        {%- for sx_fl in sx_flake_list -%}
+          {%- unless sx_fl contains "|" -%}{%- continue -%}{%- endunless -%}
+          {%- assign sx_fp = sx_fl | split: "|" -%}
+          {%- assign sx_fm = forloop.index | modulo: 3 %}
+        <div style="display:inline-block;width:14.28%;vertical-align:top;text-align:center;padding-top:{{ sx_fp[1] | strip }}px;font-family:Arial,'Segoe UI Symbol',Helvetica,sans-serif;font-size:{{ sx_fp[0] | strip }}px;line-height:{{ sx_fp[0] | strip }}px;color:{{ sx_flake_c }};opacity:{{ sx_fp[2] | strip }};">{% if sx_fm == 1 %}&#10052;&#65038;{% elsif sx_fm == 2 %}&#10053;{% else %}&#10054;{% endif %}</div>
+        {%- endfor %}
+      </div>
+      <div style="padding-top:10px;font-size:0;line-height:0;"><span style="display:inline-block;background-color:{{ sx_wine }};border-radius:999px;padding:7px 16px;font-family:{{ sx_font }};font-size:12px;line-height:14px;font-weight:800;letter-spacing:1.2px;color:#FFFFFF;text-transform:uppercase;">{{ sx_pill | upcase }}</span></div>
+      <div class="sx-h1" style="padding-top:16px;font-family:{{ sx_font }};font-size:28px;line-height:36px;font-weight:800;color:{{ sx_head }};">{{ sx_title_1 }}<br><span style="color:{{ sx_teal }};">{{ sx_title_2 }}</span></div>
       <div style="padding-top:12px;font-size:0;line-height:0;"><div style="display:inline-block;max-width:470px;vertical-align:top;font-family:{{ sx_font }};font-size:15px;line-height:23px;font-weight:400;color:{{ sx_muted }};">{{ sx_intro }}</div></div>
     </td>
   </tr>
@@ -209,7 +249,8 @@ Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1
     {%- assign sx_desc = sx_hdr[1] | strip %}
   <tr>
     <td class="sx-wrap" align="center" style="padding:34px 16px 0 16px;text-align:center;">
-      <div style="font-family:{{ sx_font }};font-size:22px;line-height:28px;font-weight:800;color:{{ sx_head }};"><span style="display:inline-block;width:5px;height:20px;background-color:{{ sx_teal }};border-radius:3px;vertical-align:-2px;">&nbsp;</span>&nbsp; {{ sx_name }}</div>
+      <div style="padding-bottom:6px;font-family:Arial,'Segoe UI Symbol',Helvetica,sans-serif;font-size:12px;line-height:14px;letter-spacing:8px;color:{{ sx_flake_c }};opacity:0.7;">&#10053;&nbsp;&#10022;&nbsp;&#10054;</div>
+      <div style="font-family:{{ sx_font }};font-size:22px;line-height:28px;font-weight:800;color:{{ sx_head }};"><span style="font-family:Arial,'Segoe UI Symbol',Helvetica,sans-serif;font-weight:400;color:{{ sx_teal }};">&#10052;&#65038;</span>&nbsp; {{ sx_name }}</div>
       <div style="padding-top:2px;font-family:{{ sx_font }};font-size:14px;line-height:20px;font-weight:400;color:{{ sx_muted }};">{{ sx_desc }}</div>
     </td>
   </tr>
@@ -330,18 +371,42 @@ Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1
       </div>
     </td>
   </tr>
-  {%- comment -%} --- final --- {%- endcomment %}
+  {%- comment -%} --- zăpada: brad, cadouri, troiene --- {%- endcomment %}
   <tr>
-    <td class="sx-wrap" align="center" style="padding:22px 16px 0 16px;text-align:center;font-size:0;line-height:0;">
-      <!--[if mso]><table role="presentation" width="528" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
-      <div style="display:inline-block;width:100%;max-width:528px;vertical-align:top;text-align:center;">
-        <div style="background-color:{{ sx_tile }};border:1px solid {{ sx_wine }};border-radius:999px;padding:12px 18px;font-family:{{ sx_font }};font-size:14px;line-height:20px;font-weight:400;color:#FFFFFF;">{{ sx_end_text }}</div>
+    <td align="center" style="padding:30px 0 0 0;text-align:center;font-size:0;line-height:0;">
+      <div style="font-size:0;line-height:0;text-align:left;">
+        <div style="display:inline-block;width:30%;vertical-align:bottom;text-align:center;font-size:0;line-height:0;">
+          <div style="font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:18px;color:{{ sx_gold }};text-align:center;">&#9733;</div>
+          <div style="font-size:0;line-height:0;text-align:center;"><span style="display:inline-block;width:0;height:0;border-left:16px solid transparent;border-right:16px solid transparent;border-bottom:20px solid {{ sx_tree }};"></span></div>
+          <div style="font-size:0;line-height:0;text-align:center;"><span style="display:inline-block;width:0;height:0;border-left:24px solid transparent;border-right:24px solid transparent;border-bottom:24px solid {{ sx_tree }};"></span></div>
+          <div style="font-size:0;line-height:0;text-align:center;"><span style="display:inline-block;width:0;height:0;border-left:32px solid transparent;border-right:32px solid transparent;border-bottom:28px solid {{ sx_tree }};"></span></div>
+          <div style="font-size:0;line-height:0;text-align:center;"><span style="display:inline-block;width:10px;height:10px;background-color:{{ sx_trunk }};"></span></div>
+        </div>
+        <div style="display:inline-block;width:40%;vertical-align:bottom;font-size:0;line-height:0;text-align:center;font-family:Arial,'Segoe UI Symbol',Helvetica,sans-serif;color:{{ sx_flake_c }};"><span style="font-size:14px;line-height:30px;opacity:0.6;">&#10053;</span>&nbsp;&nbsp;&nbsp;<span style="font-size:20px;line-height:30px;opacity:0.9;">&#10052;&#65038;</span>&nbsp;&nbsp;&nbsp;<span style="font-size:12px;line-height:30px;opacity:0.5;">&#10054;</span></div>
+        <div style="display:inline-block;width:30%;vertical-align:bottom;text-align:center;font-size:0;line-height:0;">
+          <span style="display:inline-block;vertical-align:bottom;text-align:center;font-size:0;line-height:0;">
+            <span style="display:block;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:14px;color:{{ sx_gold }};text-align:center;">&#10048;</span>
+            <span style="display:block;width:40px;height:9px;background-color:{{ sx_wine }};border-radius:2px;text-align:center;"><span style="display:inline-block;width:7px;height:9px;background-color:{{ sx_gold }};"></span></span>
+            <span style="display:block;width:36px;height:30px;margin-left:2px;background-color:{{ sx_wine }};text-align:center;"><span style="display:inline-block;width:7px;height:30px;background-color:{{ sx_gold }};"></span></span>
+          </span>&nbsp;<span style="display:inline-block;vertical-align:bottom;text-align:center;font-size:0;line-height:0;">
+            <span style="display:block;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:12px;color:#FFFFFF;text-align:center;">&#10048;</span>
+            <span style="display:block;width:30px;height:7px;background-color:{{ sx_teal }};border-radius:2px;text-align:center;"><span style="display:inline-block;width:6px;height:7px;background-color:#FFFFFF;"></span></span>
+            <span style="display:block;width:26px;height:20px;margin-left:2px;background-color:{{ sx_teal }};text-align:center;"><span style="display:inline-block;width:6px;height:20px;background-color:#FFFFFF;"></span></span>
+          </span>
+        </div>
       </div>
-      <!--[if mso]></td></tr></table><![endif]-->
+      <div style="font-size:0;line-height:0;text-align:left;"><span style="display:inline-block;width:22%;height:26px;vertical-align:bottom;background-color:{{ sx_snow }};border-radius:50% 50% 0 0 / 100% 100% 0 0;"></span><span style="display:inline-block;width:16%;height:14px;vertical-align:bottom;background-color:{{ sx_snow }};border-radius:50% 50% 0 0 / 100% 100% 0 0;"></span><span style="display:inline-block;width:24%;height:20px;vertical-align:bottom;background-color:{{ sx_snow }};border-radius:50% 50% 0 0 / 100% 100% 0 0;"></span><span style="display:inline-block;width:14%;height:12px;vertical-align:bottom;background-color:{{ sx_snow }};border-radius:50% 50% 0 0 / 100% 100% 0 0;"></span><span style="display:inline-block;width:24%;height:24px;vertical-align:bottom;background-color:{{ sx_snow }};border-radius:50% 50% 0 0 / 100% 100% 0 0;"></span></div>
+    </td>
+  </tr>
+  {%- comment -%} --- final, pe zăpadă --- {%- endcomment %}
+  <tr>
+    <td class="sx-wrap" align="center" bgcolor="{{ sx_snow }}" style="padding:22px 16px 0 16px;text-align:center;background-color:{{ sx_snow }};">
+      <div style="font-family:{{ sx_font }};font-size:26px;line-height:32px;font-weight:800;color:{{ sx_wine }};">{{ sx_greeting }}</div>
+      <div style="padding-top:8px;font-family:{{ sx_font }};font-size:15px;line-height:22px;font-weight:400;color:{{ sx_ink }};">{{ sx_end_text }}</div>
     </td>
   </tr>
   <tr>
-    <td align="center" style="padding:22px 12px 0 12px;text-align:center;">
+    <td align="center" bgcolor="{{ sx_snow }}" style="padding:20px 12px 0 12px;text-align:center;background-color:{{ sx_snow }};">
       <!--[if mso]>
       <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{ sx_cta_url }}" style="height:52px;v-text-anchor:middle;width:300px;" arcsize="50%" stroke="f" fillcolor="{{ sx_teal }}">
         <w:anchorlock/>
@@ -354,6 +419,6 @@ Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1
     </td>
   </tr>
   <tr>
-    <td align="center" style="padding:16px 24px 32px 24px;text-align:center;font-family:{{ sx_font }};font-size:12px;line-height:18px;font-weight:400;color:#8E9396;">{{ sx_note }}</td>
+    <td align="center" bgcolor="{{ sx_snow }}" style="padding:16px 24px 30px 24px;text-align:center;background-color:{{ sx_snow }};font-family:{{ sx_font }};font-size:12px;line-height:18px;font-weight:400;color:#6B7276;">{{ sx_note }}</td>
   </tr>
 </table>
