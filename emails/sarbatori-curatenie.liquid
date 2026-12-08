@@ -4,10 +4,11 @@
   (curățenie înainte de musafiri + stoc de scutece pentru zilele libere)
 ---------------------------------------------------------------------
   Se pune SUB bannerul „Îți faci lista de cumpărături pentru Crăciun?”
-  (bloc Imagine în Shopify Email) și continuă stilul lui: fundal
-  turcoaz, titluri albe, roșul fundițelor, fulgi reali.
-  Fulgii și funda sunt decupați din banner și găzduiți public pe
-  GitHub (jsDelivr), în emails/assets/sarbatori/.
+  (bloc Imagine în Shopify Email). Fundal #00BCC5, titluri albe, roșul
+  fundițelor. Fulgii-steluță și fundițele sunt decupate din imaginea de
+  iarnă și găzduite public pe GitHub (jsDelivr), în
+  emails/assets/sarbatori/. Cardurile au toate aceeași înălțime (fără
+  rânduri goale, care în Shopify se strâng).
   1. Pastilă roșie „Lista de Crăciun” + titlu „Bifează de pe acum /
      tot ce îți trebuie.” + text (din postarea de Instagram).
   2. „Lista ta de Crăciun”: card alb ca o cutie de cadou, cu fundă și
@@ -64,14 +65,14 @@
 {%- assign sx_cta_url   = "https://smartinoshop.ro" -%}
 {%- assign sx_note      = "Prețurile sunt cele afișate pe smartinoshop.ro la 8 decembrie 2026 și pot varia în funcție de stoc și de oferte. Prețul final este cel afișat în coș." -%}
 
-{%- comment -%} Imagini de iarnă (decupate din banner) {%- endcomment -%}
-{%- assign sx_img_snow  = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@dd9011a2bd41a42ba44f829e8ddcd82b7f6b5e6d/emails/assets/sarbatori/snow-row.png" -%}
-{%- assign sx_img_floor = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@dd9011a2bd41a42ba44f829e8ddcd82b7f6b5e6d/emails/assets/sarbatori/snow-floor.png" -%}
-{%- assign sx_img_bow   = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@dd9011a2bd41a42ba44f829e8ddcd82b7f6b5e6d/emails/assets/sarbatori/bow.png" -%}
-{%- assign sx_img_flake = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@dd9011a2bd41a42ba44f829e8ddcd82b7f6b5e6d/emails/assets/sarbatori/flake.png" -%}
+{%- comment -%} Imagini de iarnă: fulgi și fundițe decupate din imaginea de iarnă {%- endcomment -%}
+{%- assign sx_img_snow  = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@9e827eb3b7ecb39c05cccfa24868923af903c39d/emails/assets/sarbatori/deco-row.png" -%}
+{%- assign sx_img_floor = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@9e827eb3b7ecb39c05cccfa24868923af903c39d/emails/assets/sarbatori/deco-floor.png" -%}
+{%- assign sx_img_bow   = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@9e827eb3b7ecb39c05cccfa24868923af903c39d/emails/assets/sarbatori/bow-top.png" -%}
+{%- assign sx_img_icon  = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@9e827eb3b7ecb39c05cccfa24868923af903c39d/emails/assets/sarbatori/bow-icon.png" -%}
 
 {%- comment -%} Culori (din banner) și font {%- endcomment -%}
-{%- assign sx_bg        = "#2BD2EC" -%}           {%- comment -%} turcoazul de jos din banner {%- endcomment -%}
+{%- assign sx_bg        = "#00BCC5" -%}           {%- comment -%} fundalul emailului {%- endcomment -%}
 {%- assign sx_head      = "#FFFFFF" -%}           {%- comment -%} titluri {%- endcomment -%}
 {%- assign sx_text      = "#06404D" -%}           {%- comment -%} textele de pe turcoaz {%- endcomment -%}
 {%- assign sx_red       = "#C8102E" -%}           {%- comment -%} roșul fundițelor {%- endcomment -%}
@@ -221,7 +222,7 @@ Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1
   </tr>
   <tr>
     <td class="sx-wrap" align="center" style="padding:4px 16px 0 16px;text-align:center;">
-      <div style="font-family:{{ sx_font }};font-size:24px;line-height:30px;font-weight:800;color:{{ sx_head }};"><img src="{{ sx_img_flake }}" width="44" alt="" style="display:inline-block;width:44px;height:auto;border:0;vertical-align:-2px;">&nbsp; {{ sx_name }}</div>
+      <div style="font-family:{{ sx_font }};font-size:24px;line-height:30px;font-weight:800;color:{{ sx_head }};"><img src="{{ sx_img_icon }}" width="38" alt="" style="display:inline-block;width:38px;height:auto;border:0;vertical-align:-7px;">&nbsp; {{ sx_name }}</div>
       <div style="padding-top:2px;font-family:{{ sx_font }};font-size:14px;line-height:20px;font-weight:500;color:{{ sx_text }};">{{ sx_desc }}</div>
     </td>
   </tr>
@@ -304,16 +305,16 @@ Actual | Păturici absorbante Actual, 30 buc | https://cdn.shopify.com/s/files/1
           <div class="sx-col" style="display:inline-block;width:100%;max-width:170px;vertical-align:top;font-size:14px;line-height:20px;text-align:left;">
             <div style="padding:6px;">
               <div class="sx-card" style="background-color:#FFFFFF;border:1px solid #FFFFFF;border-radius:16px;padding:10px;">
-                <div style="height:22px;overflow:hidden;font-size:0;line-height:0;">{% if sx_badge != "" %}<span style="display:inline-block;background-color:{{ sx_red }};border-radius:7px;padding:3px 8px;font-family:{{ sx_font }};font-size:13px;line-height:16px;font-weight:800;color:#FFFFFF;white-space:nowrap;">{{ sx_badge }}</span>{% elsif sx_revn >= sx_fav_min %}<span style="display:inline-block;background-color:{{ sx_btn }};border-radius:7px;padding:3px 8px;font-family:{{ sx_font }};font-size:11px;line-height:16px;font-weight:800;letter-spacing:0.5px;color:#FFFFFF;white-space:nowrap;text-transform:uppercase;"><span style="font-family:Arial,Helvetica,sans-serif;color:{{ sx_star }};">&#9733;</span> {{ sx_fav_lbl | upcase }}</span>{% endif %}</div>
+                <div style="height:22px;overflow:hidden;font-size:0;line-height:0;">{% if sx_badge != "" %}<span style="display:inline-block;background-color:{{ sx_red }};border-radius:7px;padding:3px 8px;font-family:{{ sx_font }};font-size:13px;line-height:16px;font-weight:800;color:#FFFFFF;white-space:nowrap;">{{ sx_badge }}</span>{% elsif sx_revn >= sx_fav_min %}<span style="display:inline-block;background-color:{{ sx_btn }};border-radius:7px;padding:3px 8px;font-family:{{ sx_font }};font-size:11px;line-height:16px;font-weight:800;letter-spacing:0.5px;color:#FFFFFF;white-space:nowrap;text-transform:uppercase;"><span style="font-family:Arial,Helvetica,sans-serif;color:{{ sx_star }};">&#9733;</span> {{ sx_fav_lbl | upcase }}</span>{% else %}<span style="display:inline-block;padding:3px 8px;font-family:{{ sx_font }};font-size:13px;line-height:16px;font-weight:800;color:#FFFFFF;white-space:nowrap;">-0%</span>{% endif %}</div>
                 <div class="sx-imgbox" style="margin-top:4px;height:124px;text-align:center;font-size:0;line-height:0;">
                   <a href="{{ sx_purl }}" target="_blank" style="text-decoration:none;"><img class="sx-img" src="{{ sx_img }}" width="124" alt="{{ sx_alt }}" style="display:inline-block;vertical-align:middle;width:auto;height:auto;max-width:100%;max-height:124px;border:0;outline:none;text-decoration:none;"></a>
                 </div>
                 <div class="sx-brand" style="margin-top:8px;height:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-family:{{ sx_font }};font-size:11px;line-height:15px;font-weight:700;color:{{ sx_teal_dark }};">{{ sx_brand }}</div>
                 <div class="sx-title" style="margin-top:2px;height:36px;overflow:hidden;font-family:{{ sx_font }};font-size:12.5px;line-height:18px;font-weight:600;color:{{ sx_ink }};"><a href="{{ sx_purl }}" target="_blank" style="color:{{ sx_ink }};text-decoration:none;line-height:inherit;">{{ sx_title2 }}</a></div>
-                <div style="margin-top:5px;height:16px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:12px;line-height:16px;font-weight:400;color:#5F676C;">{% if sx_full > 0 %}<span class="sx-stars" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:1px;color:{{ sx_star }};">{% for sx_st in (1..5) %}{% if sx_st <= sx_full %}&#9733;{% else %}<span style="color:#D3D9DB;">&#9733;</span>{% endif %}{% endfor %}</span>&nbsp;<span style="font-weight:700;color:{{ sx_ink }};">{{ sx_rate_txt }}</span>{% if sx_revs != "" %} ({{ sx_revs }}){% endif %}{% else %}&nbsp;{% endif %}</div>
-                <div style="padding-top:6px;white-space:nowrap;font-family:{{ sx_font }};font-size:12px;line-height:15px;font-weight:400;color:#8A9095;">{% if sx_oc > sx_nc %}<span style="text-decoration:line-through;">{{ sx_pf[1] }} {{ sx_currency }}</span>{% else %}&nbsp;{% endif %}</div>
-                <div class="sx-price" style="white-space:nowrap;font-family:{{ sx_font }};font-size:17px;line-height:22px;font-weight:800;color:{% if sx_oc > sx_nc %}{{ sx_red }}{% else %}{{ sx_text }}{% endif %};">{{ sx_pf[0] }} {{ sx_currency }}</div>
-                <div style="height:16px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:11px;line-height:16px;font-weight:700;color:{{ sx_teal_dark }};">{% if sx_sc > 0 %}{{ sx_save_lbl }} {{ sx_pf[2] }} {{ sx_currency }}{% else %}&nbsp;{% endif %}</div>
+                <div style="margin-top:5px;height:16px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:12px;line-height:16px;font-weight:400;color:#5F676C;">{% if sx_full > 0 %}<span class="sx-stars" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:1px;color:{{ sx_star }};">{% for sx_st in (1..5) %}{% if sx_st <= sx_full %}&#9733;{% else %}<span style="color:#D3D9DB;">&#9733;</span>{% endif %}{% endfor %}</span>&nbsp;<span style="font-weight:700;color:{{ sx_ink }};">{{ sx_rate_txt }}</span>{% if sx_revs != "" %} ({{ sx_revs }}){% endif %}{% else %}<span style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:1px;color:#FFFFFF;">&#9733;&#9733;&#9733;&#9733;&#9733;</span>{% endif %}</div>
+                <div style="margin-top:6px;height:15px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:12px;line-height:15px;font-weight:400;color:#8A9095;">{% if sx_oc > sx_nc %}<span style="text-decoration:line-through;">{{ sx_pf[1] }} {{ sx_currency }}</span>{% else %}<span style="color:#FFFFFF;">{{ sx_pf[0] }} {{ sx_currency }}</span>{% endif %}</div>
+                <div class="sx-price" style="height:22px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:17px;line-height:22px;font-weight:800;color:{% if sx_oc > sx_nc %}{{ sx_red }}{% else %}{{ sx_text }}{% endif %};">{{ sx_pf[0] }} {{ sx_currency }}</div>
+                <div style="height:16px;overflow:hidden;white-space:nowrap;font-family:{{ sx_font }};font-size:11px;line-height:16px;font-weight:700;color:{{ sx_teal_dark }};">{% if sx_sc > 0 %}{{ sx_save_lbl }} {{ sx_pf[2] }} {{ sx_currency }}{% else %}<span style="color:#FFFFFF;">{{ sx_save_lbl }}</span>{% endif %}</div>
                 <div style="padding-top:8px;">
                   <div style="background-color:{{ sx_btn }};border-radius:999px;text-align:center;overflow:hidden;">
                     <a class="sx-cta" href="{{ sx_add }}" target="_blank" style="display:block;padding:10px 6px;font-family:{{ sx_font }};font-size:13px;line-height:17px;font-weight:700;color:#FFFFFF;text-decoration:none;white-space:nowrap;"><span style="font-family:Arial,Helvetica,sans-serif;color:#FF6B7D;">+</span>&nbsp;{{ sx_card_cta }}</a>
