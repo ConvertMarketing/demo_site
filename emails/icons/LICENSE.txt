@@ -3,3 +3,4 @@ Iconițele smartino-*.png sunt randate (culoare #00B8C7) din Tabler Icons
 Iconițe folosite: sofa, christmas-tree, tools-kitchen-2, bath, spray, basket.
 Iconițele smartino-camera/online/magazin.png (culoare #00BCC5): sofa, shopping-cart, building-store.
 Iconița smartino-cos-alb.png (albă) este randată din Lucide (https://lucide.dev), licență ISC: shopping-bag.
+Iconița smartino-pin-teal.png (#05B4C4): Tabler map-pin.
