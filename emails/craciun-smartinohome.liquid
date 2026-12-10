@@ -8,6 +8,7 @@
   Se pune SUB bannerul vertical „În luna decembrie, aducem în prim-plan
   colecția de Crăciun!” (bloc Imagine în Shopify Email). Fundal #05B1C0,
   text alb, roșul panglicii din creativ.
+  0. Bandă vișinie sub banner: „−50% la colecția de Crăciun · 2–24 decembrie”.
   1. 2 secțiuni a câte 6 produse (3 pe rând desktop, 2 pe rând mobil):
      Decorațiuni și lumini → Lumânări și arome. Card: −50%, poză, titlu,
      preț vechi tăiat, preț nou și butonul pătrat cu iconița de coș.
@@ -27,6 +28,7 @@
 {%- assign hc_currency  = "lei" -%}
 {%- assign hc_title_max = 38 -%}
 
+{%- assign hc_band_text = "−50% la colecția de Crăciun · <span style='white-space:nowrap;'>2–24 decembrie</span>" -%}   {%- comment -%} banda de sub banner; gol = bandă fără text {%- endcomment -%}
 {%- assign hc_cta_text  = "Vezi toată colecția" -%}
 {%- assign hc_cta_url   = "https://smartinohome.ro/collections/craciun" -%}
 {%- assign hc_note      = "Reducerea de 50% se aplică automat în coșul de cumpărături și la casa de marcat. <strong>Ofertă valabilă în perioada 02–24.12.2026</strong>, pe smartinohome.ro și în magazinul Smartino Home Snagov, în limita stocului disponibil." -%}
@@ -41,7 +43,7 @@
 {%- assign hc_btn       = "#05B1C0" -%}           {%- comment -%} butonul cu coș din card {%- endcomment -%}
 {%- assign hc_white     = "#FFFFFF" -%}
 {%- assign hc_teal_txt  = "#0EA9B6" -%}           {%- comment -%} textul de pe butoanele albe {%- endcomment -%}
-{%- assign hc_red       = "#B00014" -%}           {%- comment -%} roșul panglicii {%- endcomment -%}
+{%- assign hc_red       = "#B00014" -%}           {%- comment -%} roșul panglicii (și banda de sub banner) {%- endcomment -%}
 {%- assign hc_ink       = "#111418" -%}
 {%- assign hc_font      = "'Quicksand', Arial, Helvetica, sans-serif" -%}   {%- comment -%} fontul de pe smartinohome.ro {%- endcomment -%}
 
@@ -93,6 +95,7 @@ Suport lumânare stea, auriu | https://cdn.shopify.com/s/files/1/1050/9189/1539/
 <style>
   @media only screen and (max-width: 480px) {
     .hc-pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .hc-band { font-size: 12px !important; letter-spacing: 0.6px !important; padding: 11px 12px !important; }
     .hc-col { width: 50% !important; max-width: 50% !important; }
     .hc-card { padding: 8px !important; }
     .hc-imgbox { height: 116px !important; }
@@ -108,6 +111,10 @@ Suport lumânare stea, auriu | https://cdn.shopify.com/s/files/1/1050/9189/1539/
   }
 </style>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{{ hc_bg }}"{% if hc_snow != "" %} background="{{ hc_snow }}"{% endif %} style="background-color:{{ hc_bg }};{% if hc_snow != "" %}background-image:url('{{ hc_snow }}');background-repeat:repeat;background-position:center top;background-size:600px 600px;{% endif %}">
+  {%- comment -%} --- banda vișinie de sub banner --- {%- endcomment %}
+  <tr>
+    <td class="hc-band" align="center" bgcolor="{{ hc_red }}" style="background-color:{{ hc_red }};padding:13px 16px;text-align:center;font-family:{{ hc_font }};font-size:14px;line-height:20px;font-weight:700;letter-spacing:1px;color:#FFFFFF;text-transform:uppercase;">{% if hc_band_text != "" %}{{ hc_band_text }}{% else %}&nbsp;{% endif %}</td>
+  </tr>
   {%- comment -%} --- secțiunile cu produse --- {%- endcomment -%}
   {%- for hc_s in hc_sections -%}
     {%- assign hc_parts = hc_s | split: "##" -%}
