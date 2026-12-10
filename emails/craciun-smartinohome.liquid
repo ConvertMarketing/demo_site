@@ -3,6 +3,8 @@
   EMAIL „COLECȚIA DE CRĂCIUN −50%” — SMARTINO HOME
   (02–24.12.2026, pe smartinohome.ro și în magazinul din Snagov)
 ---------------------------------------------------------------------
+  Fontul e Quicksand, ca pe smartinohome.ro. Pe fundal sunt fulgi discreți
+  (o imagine care se repetă).
   Se pune SUB bannerul vertical „În luna decembrie, aducem în prim-plan
   colecția de Crăciun!” (bloc Imagine în Shopify Email). Fundal #05B1C0,
   text alb, roșul panglicii din creativ.
@@ -35,12 +37,13 @@
 
 {%- comment -%} Culori (din creativ) și font {%- endcomment -%}
 {%- assign hc_bg        = "#05B1C0" -%}           {%- comment -%} fundalul emailului {%- endcomment -%}
+{%- assign hc_snow      = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@f0f2ccb54c2b3dc4e4d9854a34f88bc043caebca/emails/assets/craciun-home/snow-bg.png" -%}   {%- comment -%} fulgii de pe fundal; gol = fără {%- endcomment -%}
 {%- assign hc_btn       = "#05B1C0" -%}           {%- comment -%} butonul cu coș din card {%- endcomment -%}
 {%- assign hc_white     = "#FFFFFF" -%}
 {%- assign hc_teal_txt  = "#0EA9B6" -%}           {%- comment -%} textul de pe butoanele albe {%- endcomment -%}
 {%- assign hc_red       = "#B00014" -%}           {%- comment -%} roșul panglicii {%- endcomment -%}
 {%- assign hc_ink       = "#111418" -%}
-{%- assign hc_font      = "'Roboto', Arial, Helvetica, sans-serif" -%}
+{%- assign hc_font      = "'Quicksand', Arial, Helvetica, sans-serif" -%}   {%- comment -%} fontul de pe smartinohome.ro {%- endcomment -%}
 
 {%- comment -%}
   ===== 2. SECȚIUNI =====
@@ -85,7 +88,7 @@ Suport lumânare stea, auriu | https://cdn.shopify.com/s/files/1/1050/9189/1539/
 
 {%- comment -%} ===== 3. ȘABLON (nu e nevoie să modifici mai jos) ===== {%- endcomment -%}
 <!--[if !mso]><!-->
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 <!--<![endif]-->
 <style>
   @media only screen and (max-width: 480px) {
@@ -104,7 +107,7 @@ Suport lumânare stea, auriu | https://cdn.shopify.com/s/files/1/1050/9189/1539/
     .hc-price { font-size: 14px !important; }
   }
 </style>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{{ hc_bg }}" style="background-color:{{ hc_bg }};">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{{ hc_bg }}"{% if hc_snow != "" %} background="{{ hc_snow }}"{% endif %} style="background-color:{{ hc_bg }};{% if hc_snow != "" %}background-image:url('{{ hc_snow }}');background-repeat:repeat;background-position:center top;background-size:600px 600px;{% endif %}">
   {%- comment -%} --- secțiunile cu produse --- {%- endcomment -%}
   {%- for hc_s in hc_sections -%}
     {%- assign hc_parts = hc_s | split: "##" -%}
@@ -114,7 +117,7 @@ Suport lumânare stea, auriu | https://cdn.shopify.com/s/files/1/1050/9189/1539/
     {%- assign hc_desc = hc_hdr[1] | strip %}
   <tr>
     <td class="hc-pad" align="center" style="padding:30px 16px 0 16px;text-align:center;">
-      <div style="font-family:{{ hc_font }};font-size:24px;line-height:30px;font-weight:900;color:{{ hc_white }};text-transform:uppercase;">{{ hc_name | upcase }}</div>
+      <div style="font-family:{{ hc_font }};font-size:24px;line-height:30px;font-weight:700;color:{{ hc_white }};text-transform:uppercase;">{{ hc_name | upcase }}</div>
       <div style="padding-top:2px;font-family:{{ hc_font }};font-size:15px;line-height:22px;font-weight:400;color:{{ hc_white }};">{{ hc_desc }}</div>
     </td>
   </tr>
@@ -177,14 +180,14 @@ Suport lumânare stea, auriu | https://cdn.shopify.com/s/files/1/1050/9189/1539/
           <div class="hc-col" style="display:inline-block;width:100%;max-width:170px;vertical-align:top;font-size:14px;line-height:20px;text-align:left;">
             <div style="padding:6px;">
               <div class="hc-card" style="background-color:#FFFFFF;border:1px solid #FFFFFF;border-radius:16px;padding:10px;">
-                <div style="height:22px;overflow:hidden;font-size:0;line-height:0;">{% if hc_badge != "" %}<span style="display:inline-block;background-color:{{ hc_red }};border-radius:7px;padding:3px 8px;font-family:{{ hc_font }};font-size:13px;line-height:16px;font-weight:900;color:#FFFFFF;white-space:nowrap;">{{ hc_badge }}</span>{% else %}<span style="display:inline-block;padding:3px 8px;font-family:{{ hc_font }};font-size:13px;line-height:16px;font-weight:900;color:#FFFFFF;">-0%</span>{% endif %}</div>
+                <div style="height:22px;overflow:hidden;font-size:0;line-height:0;">{% if hc_badge != "" %}<span style="display:inline-block;background-color:{{ hc_red }};border-radius:7px;padding:3px 8px;font-family:{{ hc_font }};font-size:13px;line-height:16px;font-weight:700;color:#FFFFFF;white-space:nowrap;">{{ hc_badge }}</span>{% else %}<span style="display:inline-block;padding:3px 8px;font-family:{{ hc_font }};font-size:13px;line-height:16px;font-weight:700;color:#FFFFFF;">-0%</span>{% endif %}</div>
                 <div class="hc-imgbox" style="margin-top:4px;height:124px;text-align:center;font-size:0;line-height:0;">
                   <a href="{{ hc_purl }}" target="_blank" style="text-decoration:none;"><img class="hc-img" src="{{ hc_img }}" width="124" alt="{{ hc_alt }}" style="display:inline-block;vertical-align:middle;width:auto;height:auto;max-width:100%;max-height:124px;border:0;outline:none;text-decoration:none;"></a>
                 </div>
-                <div class="hc-title" style="margin-top:10px;height:36px;overflow:hidden;font-family:{{ hc_font }};font-size:13px;line-height:18px;font-weight:500;color:{{ hc_ink }};"><a href="{{ hc_purl }}" target="_blank" style="color:{{ hc_ink }};text-decoration:none;line-height:inherit;">{{ hc_title2 }}</a></div>
+                <div class="hc-title" style="margin-top:10px;height:36px;overflow:hidden;font-family:{{ hc_font }};font-size:13px;line-height:18px;font-weight:600;color:{{ hc_ink }};"><a href="{{ hc_purl }}" target="_blank" style="color:{{ hc_ink }};text-decoration:none;line-height:inherit;">{{ hc_title2 }}</a></div>
                 <div style="margin-top:6px;height:15px;overflow:hidden;white-space:nowrap;font-family:{{ hc_font }};font-size:12px;line-height:15px;font-weight:400;color:#8A9095;">{% if hc_oc > hc_nc %}<span style="text-decoration:line-through;">{{ hc_pf[1] }} {{ hc_currency }}</span>{% else %}<span style="color:#FFFFFF;">{{ hc_pf[0] }} {{ hc_currency }}</span>{% endif %}</div>
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-                  <td valign="top" style="vertical-align:top;padding:7px 4px 0 0;text-align:left;"><div class="hc-price" style="height:22px;overflow:hidden;white-space:nowrap;font-family:{{ hc_font }};font-size:18px;line-height:22px;font-weight:900;color:{% if hc_oc > hc_nc %}{{ hc_red }}{% else %}{{ hc_ink }}{% endif %};">{{ hc_pf[0] }} {{ hc_currency }}</div></td>
+                  <td valign="top" style="vertical-align:top;padding:7px 4px 0 0;text-align:left;"><div class="hc-price" style="height:22px;overflow:hidden;white-space:nowrap;font-family:{{ hc_font }};font-size:18px;line-height:22px;font-weight:700;color:{% if hc_oc > hc_nc %}{{ hc_red }}{% else %}{{ hc_ink }}{% endif %};">{{ hc_pf[0] }} {{ hc_currency }}</div></td>
                   <td class="hc-cta-td" width="36" valign="top" align="right" style="width:36px;vertical-align:top;text-align:right;font-size:0;line-height:0;"><a class="hc-cta" href="{{ hc_add }}" target="_blank" title="{{ hc_card_cta }}" style="display:inline-block;padding:8px;background-color:{{ hc_btn }};border-radius:10px;font-size:0;line-height:0;text-decoration:none;"><img src="{{ hc_img_cart }}" width="20" height="20" alt="{{ hc_card_cta }}" style="display:block;width:20px;height:20px;border:0;outline:none;text-decoration:none;"></a></td>
                 </tr></table>
               </div>
@@ -207,7 +210,7 @@ Suport lumânare stea, auriu | https://cdn.shopify.com/s/files/1/1050/9189/1539/
       </v:roundrect>
       <![endif]-->
       <!--[if !mso]><!-->
-      <a class="hc-btn-main" href="{{ hc_cta_url }}" target="_blank" style="display:inline-block;background-color:#FFFFFF;border-radius:10px;padding:16px 28px;font-family:{{ hc_font }};font-size:16px;line-height:20px;font-weight:900;color:{{ hc_teal_txt }};text-decoration:none;text-transform:uppercase;">{{ hc_cta_text | upcase }}&nbsp;&#8594;</a>
+      <a class="hc-btn-main" href="{{ hc_cta_url }}" target="_blank" style="display:inline-block;background-color:#FFFFFF;border-radius:10px;padding:16px 28px;font-family:{{ hc_font }};font-size:16px;line-height:20px;font-weight:700;color:{{ hc_teal_txt }};text-decoration:none;text-transform:uppercase;">{{ hc_cta_text | upcase }}&nbsp;&#8594;</a>
       <!--<![endif]-->
     </td>
   </tr>
