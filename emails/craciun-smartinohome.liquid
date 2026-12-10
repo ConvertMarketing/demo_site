@@ -1,0 +1,266 @@
+{%- comment -%}
+=====================================================================
+  EMAIL „COLECȚIA DE CRĂCIUN −50%” — SMARTINO HOME
+  (02–24.12.2026, pe smartinohome.ro și în magazinul din Snagov)
+---------------------------------------------------------------------
+  Designul urmează creativele de Crăciun: fundal turcoaz #5CBFD4 (ca jos
+  în banner, ca trecerea să nu se vadă), text
+  alb, crenguța cu luminițe sus (și întoarsă jos), eticheta albă
+  „TE AȘTEPTĂM CU”, panglica roșie „50% REDUCERE” (decupate din creativ),
+  butoane albe cu text turcoaz „SMARTINOHOME.RO →” și „SMARTINO SNAGOV”.
+  Se pune SUB bannerul „Moș Crăciun e mai smart pe an ce trece”.
+  1. Crenguța + „În luna decembrie, aducem în prim-plan colecția de
+     Crăciun!” + „TE AȘTEPTĂM CU” + panglica 50% + text + 2 butoane.
+  2. 2 secțiuni a câte 6 produse (3 pe rând desktop, 2 pe rând mobil):
+     Decorațiuni și lumini → Lumânări și arome. Card: −50%, poză, titlu,
+     preț vechi tăiat, preț nou și butonul pătrat cu iconița de coș.
+  3. Buton „Vezi toată colecția” + nota din creativ + crenguța de jos.
+
+  BUTONUL CU COȘUL = smartinohome.ro/cart/add?id=ID&quantity=1
+  Produsele: cele mai vândute din smartinohome.ro/collections/craciun,
+  doar cele pe stoc. Prețurile sunt cele de pe site din 10.12.2026.
+=====================================================================
+{%- endcomment -%}
+
+{%- comment -%} ===== 1. SETĂRI ===== {%- endcomment -%}
+{%- assign hc_shop      = "https://smartinohome.ro" -%}
+{%- assign hc_title_1   = "În luna decembrie,<br>aducem în prim&#8209;plan" -%}
+{%- assign hc_title_2   = "colecția de Crăciun!" -%}      {%- comment -%} rândul îngroșat {%- endcomment -%}
+{%- assign hc_pill      = "Te așteptăm cu" -%}
+{%- assign hc_intro     = "Decorațiuni, lumini, lumânări și arome de sărbători, acum la jumătate de preț. Reducerea se aplică automat în coș și la casa de&nbsp;marcat." -%}
+{%- assign hc_btn_1     = "smartinohome.ro" -%}
+{%- assign hc_btn_1_url = "https://smartinohome.ro/collections/craciun" -%}
+{%- assign hc_btn_2     = "Smartino Snagov" -%}
+{%- assign hc_btn_2_url = "https://www.google.com/maps/search/?api=1&query=Smartino+Home+Snagov+Plaza+Tancabesti" -%}
+
+{%- assign hc_card_cta  = "Adaugă în coș" -%}         {%- comment -%} textul ascuns al butonului cu coș {%- endcomment -%}
+{%- assign hc_currency  = "lei" -%}
+{%- assign hc_title_max = 38 -%}
+
+{%- assign hc_cta_text  = "Vezi toată colecția" -%}
+{%- assign hc_cta_url   = "https://smartinohome.ro/collections/craciun" -%}
+{%- assign hc_note      = "Reducerea de 50% se aplică automat în coșul de cumpărături și la casa de marcat. <strong>Ofertă valabilă în perioada 02–24.12.2026</strong>, pe smartinohome.ro și în magazinul Smartino Home Snagov, în limita stocului disponibil." -%}
+
+{%- comment -%} Imagini (decupate din creativ, găzduite pe GitHub) {%- endcomment -%}
+{%- assign hc_img_branch = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@d5a8c802891dd00f04aab0139025b03513e1e1b2/emails/assets/craciun-home/branch-top-short.png" -%}
+{%- assign hc_img_branch2 = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@d5a8c802891dd00f04aab0139025b03513e1e1b2/emails/assets/craciun-home/branch-bottom.png" -%}
+{%- assign hc_img_ribbon = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@689371fae2abcc2f7c482f30726560cf7601be81/emails/assets/craciun-home/ribbon-50.png" -%}
+{%- assign hc_img_pin   = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@689371fae2abcc2f7c482f30726560cf7601be81/emails/icons/smartino-pin-teal.png" -%}
+{%- assign hc_img_cart  = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@689371fae2abcc2f7c482f30726560cf7601be81/emails/icons/smartino-cos-alb.png" -%}
+
+{%- comment -%} Culori (din creativ) și font {%- endcomment -%}
+{%- assign hc_bg        = "#5CBFD4" -%}           {%- comment -%} turcoazul de jos din banner (trecere fără margine) {%- endcomment -%}
+{%- assign hc_btn       = "#05B4C4" -%}           {%- comment -%} butonul cu coș din card {%- endcomment -%}
+{%- assign hc_white     = "#FFFFFF" -%}
+{%- assign hc_teal_txt  = "#0EA9B6" -%}           {%- comment -%} textul de pe butoanele albe {%- endcomment -%}
+{%- assign hc_red       = "#B00014" -%}           {%- comment -%} roșul panglicii {%- endcomment -%}
+{%- assign hc_ink       = "#111418" -%}
+{%- assign hc_font      = "'Roboto', Arial, Helvetica, sans-serif" -%}
+
+{%- comment -%}
+  ===== 2. SECȚIUNI =====
+  Primul rând: Titlu secțiune | Descriere scurtă
+  Apoi câte un produs pe bloc, separate prin ##
+     Titlu | URL imagine | URL produs | ID variantă | preț | preț vechi
+  Prețurile cu punct (ex. 49.45). În texte NU folosi |.
+{%- endcomment -%}
+{%- capture hc_sec_1 -%}
+Decorațiuni și lumini | Pentru o casă care strălucește de sărbători.
+##
+Costum spiriduș pentru copii | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/208368_DEB1.jpg?v=1788786105&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/costum-salopeta-spiridus-de-craciun-copii-marimi-s-m-l | 53657823347027 | 49.45 | 98.89
+##
+Glob floral luminos 1080 LED, 60 cm | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/209826_DEB1.jpg?v=1788787596&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/glob-de-craciun-floral-luminos-1080-led-exterior-d-60-cm | 53657943048531 | 197.25 | 394.49
+##
+Siluetă spiriduș solar 40 LED | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/208815_DEB1.jpg?v=1788787003&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/silueta-spiridus-solar-de-craciun-40-led-exterior-h-40-cm | 53657819775315 | 123.35 | 246.69
+##
+Nașterea Domnului 3 LED, 11 figurine | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/169619_DEB1.jpg?v=1788783973&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/nasterea-domnului-de-craciun-3-led-11-figurine-l-29-cm | 53607396573523 | 112.75 | 225.49
+##
+Căsuță luminoasă 5 LED, albă | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/208928_DEB1.jpg?v=1788787326&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/casuta-luminoasa-de-craciun-5-led-alba-asortata-h-14-5-cm | 53657943638355 | 34.60 | 69.19
+##
+Set decor brad roșu-alb, 44 piese | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/694531RB_DEB1_2108973c-1aea-4e8a-a851-acf3cc76c58b.jpg?v=1788790411&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/set-decor-brad-de-craciun-rosu-si-alb-44-piese | 54879787254099 | 44.45 | 88.89
+{%- endcapture -%}
+
+{%- capture hc_sec_2 -%}
+Lumânări și arome | Atmosfera de Crăciun, în fiecare cameră.
+##
+Set 6 lumânări turtă dulce | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/199129_DEB1.jpg?v=1788785146&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/set-6-lumanari-parfumate-de-craciun-turta-dulce-40-g | 53608741142867 | 44.45 | 88.89
+##
+Difuzor Elan pin și scorțișoară | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/208546A_DEB1.jpg?v=1788786548&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/difuzor-de-craciun-parfum-elan-pin-scortisoara-150-ml | 53657874006355 | 59.30 | 118.59
+##
+Lumânare parfumată în borcan decorat | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/162734A_DEB1.jpg?v=1788783876&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/lumanare-parfumata-de-craciun-in-borcan-decorat-85-g | 53607910605139 | 14.60 | 29.19
+##
+Set 2 lumânări baston cu stele | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/208494_DEB1.jpg?v=1788786495&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/set-2-lumanari-de-craciun-baston-cu-stele-albe-144-g | 53657857327443 | 14.85 | 29.69
+##
+Suport lumânare măr natural, roșu | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/208432_DEB1.jpg?v=1788786303&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/suport-lumanare-de-craciun-mar-natural-rosu-l-17-cm | 53657838027091 | 37.05 | 74.09
+##
+Suport lumânare stea, auriu | https://cdn.shopify.com/s/files/1/1050/9189/1539/files/152357C_DEB1.jpg?v=1788783745&width=600&height=600&pad_color=ffffff | https://smartinohome.ro/products/platou-de-craciun-oglinda-cu-sclipici-argintiu-d-10-cm | 53606718243155 | 9.90 | 19.79
+{%- endcapture -%}
+
+{%- assign hc_sections = hc_sec_1 | append: "===" | append: hc_sec_2 | split: "===" -%}
+
+{%- comment -%} ===== 3. ȘABLON (nu e nevoie să modifici mai jos) ===== {%- endcomment -%}
+<!--[if !mso]><!-->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<!--<![endif]-->
+<style>
+  @media only screen and (max-width: 480px) {
+    .hc-pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .hc-h1 { font-size: 26px !important; line-height: 32px !important; }
+    .hc-ribbon { width: 190px !important; }
+    .hc-btn { font-size: 13px !important; padding: 11px 12px !important; }
+    .hc-col { width: 50% !important; max-width: 50% !important; }
+    .hc-card { padding: 8px !important; }
+    .hc-imgbox { height: 116px !important; }
+    .hc-img { max-height: 116px !important; }
+    .hc-price { font-size: 15px !important; }
+    .hc-cta { padding: 7px !important; }
+    .hc-cta-td { width: 34px !important; }
+    .hc-btn-main { font-size: 14px !important; padding: 15px 22px !important; }
+  }
+  @media only screen and (max-width: 350px) {
+    .hc-h1 { font-size: 23px !important; line-height: 29px !important; }
+    .hc-title { font-size: 11.5px !important; line-height: 17px !important; height: 34px !important; }
+    .hc-price { font-size: 14px !important; }
+  }
+</style>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{{ hc_bg }}" style="background-color:{{ hc_bg }};">
+  {%- comment -%} --- crenguța de sus --- {%- endcomment %}
+  <tr>
+    <td style="padding:0;font-size:0;line-height:0;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td width="38%" style="width:38%;font-size:0;line-height:0;">&nbsp;</td>
+        <td width="62%" align="right" style="width:62%;text-align:right;font-size:0;line-height:0;"><img src="{{ hc_img_branch }}" width="372" alt="" style="display:block;width:100%;max-width:372px;height:auto;border:0;outline:none;text-decoration:none;"></td>
+      </tr></table>
+    </td>
+  </tr>
+  {%- comment -%} --- intro, aliniat la stânga ca în creativ --- {%- endcomment %}
+  <tr>
+    <td class="hc-pad" align="left" style="padding:0 32px 0 32px;text-align:left;">
+      <div class="hc-h1" style="font-family:{{ hc_font }};font-size:32px;line-height:38px;font-weight:400;color:{{ hc_white }};">{{ hc_title_1 }}<br><span style="font-weight:900;">{{ hc_title_2 }}</span></div>
+      <div style="padding-top:22px;font-size:0;line-height:0;"><span style="display:inline-block;background-color:{{ hc_white }};border-radius:10px;padding:7px 12px;font-family:{{ hc_font }};font-size:17px;line-height:20px;font-weight:900;color:{{ hc_teal_txt }};text-transform:uppercase;letter-spacing:0.3px;">{{ hc_pill | upcase }}</span></div>
+      <div style="padding-top:10px;font-size:0;line-height:0;"><img class="hc-ribbon" src="{{ hc_img_ribbon }}" width="230" alt="50% reducere" style="display:block;width:230px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;"></div>
+      <div style="padding-top:14px;font-size:0;line-height:0;"><div style="display:inline-block;max-width:500px;vertical-align:top;font-family:{{ hc_font }};font-size:16px;line-height:24px;font-weight:400;color:{{ hc_white }};">{{ hc_intro }}</div></div>
+      <div style="padding-top:18px;font-size:0;line-height:0;">
+        <a class="hc-btn" href="{{ hc_btn_1_url }}" target="_blank" style="display:inline-block;margin:0 8px 8px 0;background-color:{{ hc_white }};border-radius:10px;padding:12px 16px;font-family:{{ hc_font }};font-size:15px;line-height:18px;font-weight:900;color:{{ hc_teal_txt }};text-decoration:none;text-transform:uppercase;white-space:nowrap;">{{ hc_btn_1 | upcase }}&nbsp;&#8594;</a><a class="hc-btn" href="{{ hc_btn_2_url }}" target="_blank" style="display:inline-block;margin:0 0 8px 0;background-color:{{ hc_white }};border-radius:10px;padding:12px 16px;font-family:{{ hc_font }};font-size:15px;line-height:18px;font-weight:900;color:{{ hc_teal_txt }};text-decoration:none;text-transform:uppercase;white-space:nowrap;">{{ hc_btn_2 | upcase }}&nbsp;<img src="{{ hc_img_pin }}" width="16" height="16" alt="" style="display:inline-block;width:16px;height:16px;border:0;vertical-align:-2px;"></a>
+      </div>
+    </td>
+  </tr>
+  {%- comment -%} --- secțiunile cu produse --- {%- endcomment -%}
+  {%- for hc_s in hc_sections -%}
+    {%- assign hc_parts = hc_s | split: "##" -%}
+    {%- if hc_parts.size < 2 -%}{%- continue -%}{%- endif -%}
+    {%- assign hc_hdr  = hc_parts[0] | append: " | " | split: "|" -%}
+    {%- assign hc_name = hc_hdr[0] | strip -%}
+    {%- assign hc_desc = hc_hdr[1] | strip %}
+  <tr>
+    <td class="hc-pad" align="center" style="padding:34px 16px 0 16px;text-align:center;">
+      <div style="font-family:{{ hc_font }};font-size:24px;line-height:30px;font-weight:900;color:{{ hc_white }};text-transform:uppercase;">{{ hc_name | upcase }}</div>
+      <div style="padding-top:2px;font-family:{{ hc_font }};font-size:15px;line-height:22px;font-weight:400;color:{{ hc_white }};">{{ hc_desc }}</div>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="padding:10px 10px 0 10px;text-align:center;font-size:0;line-height:0;">
+      <!--[if mso]><table role="presentation" width="540" cellpadding="0" cellspacing="0" border="0" align="center"><tr><![endif]-->
+      <div style="display:inline-block;width:100%;max-width:540px;vertical-align:top;font-size:0;line-height:0;text-align:center;">
+        {%- assign hc_n = 0 -%}
+        {%- for hc_item in hc_parts offset:1 -%}
+          {%- unless hc_item contains "|" -%}{%- continue -%}{%- endunless -%}
+          {%- assign hc_f      = hc_item | append: " | | | " | split: "|" -%}
+          {%- assign hc_title2 = hc_f[0] | strip -%}
+          {%- if hc_title2.size > hc_title_max -%}
+            {%- assign hc_cut   = hc_title2 | slice: 0, hc_title_max -%}
+            {%- assign hc_words = hc_cut | split: " " -%}
+            {%- assign hc_title2 = "" -%}
+            {%- for hc_w in hc_words -%}
+              {%- unless forloop.last -%}{%- assign hc_title2 = hc_title2 | append: hc_w | append: " " -%}{%- endunless -%}
+            {%- endfor -%}
+            {%- assign hc_title2 = hc_title2 | strip | append: "…" -%}
+          {%- endif -%}
+          {%- assign hc_title2 = hc_title2 | escape -%}
+          {%- assign hc_alt    = hc_f[0] | strip | escape -%}
+          {%- assign hc_img    = hc_f[1] | strip -%}
+          {%- assign hc_purl   = hc_f[2] | strip -%}
+          {%- assign hc_vid    = hc_f[3] | strip -%}
+          {%- assign hc_nc     = hc_f[4] | strip | times: 100 | round -%}
+          {%- assign hc_oc     = hc_f[5] | strip | times: 100 | round -%}
+          {%- assign hc_sc     = 0 -%}
+          {%- assign hc_badge  = "" -%}
+          {%- if hc_oc > hc_nc -%}
+            {%- assign hc_sc    = hc_oc | minus: hc_nc -%}
+            {%- assign hc_pct   = hc_sc | times: 100.0 | divided_by: hc_oc | round -%}
+            {%- assign hc_badge = "-" | append: hc_pct | append: "%" -%}
+          {%- endif -%}
+          {%- comment -%} formatare prețuri: 15999 → 159,99 ; 434673 → 4.346,73 {%- endcomment -%}
+          {%- assign hc_fmt_in  = hc_nc | append: "~" | append: hc_oc | split: "~" -%}
+          {%- assign hc_fmt_out = "" -%}
+          {%- for hc_v in hc_fmt_in -%}
+            {%- assign hc_c  = hc_v | plus: 0 -%}
+            {%- assign hc_i  = hc_c | divided_by: 100 | floor -%}
+            {%- assign hc_d  = hc_c | modulo: 100 -%}
+            {%- if hc_d < 10 -%}{%- assign hc_ds = hc_d | prepend: "0" -%}{%- else -%}{%- assign hc_ds = hc_d | append: "" -%}{%- endif -%}
+            {%- if hc_i >= 1000 -%}
+              {%- assign hc_th = hc_i | divided_by: 1000 | floor -%}
+              {%- assign hc_r  = hc_i | modulo: 1000 -%}
+              {%- if hc_r < 10 -%}{%- assign hc_rs = hc_r | prepend: "00" -%}{%- elsif hc_r < 100 -%}{%- assign hc_rs = hc_r | prepend: "0" -%}{%- else -%}{%- assign hc_rs = hc_r | append: "" -%}{%- endif -%}
+              {%- assign hc_is = hc_th | append: "." | append: hc_rs -%}
+            {%- else -%}
+              {%- assign hc_is = hc_i | append: "" -%}
+            {%- endif -%}
+            {%- assign hc_fmt_out = hc_fmt_out | append: hc_is | append: "," | append: hc_ds | append: "~" -%}
+          {%- endfor -%}
+          {%- assign hc_pf  = hc_fmt_out | split: "~" -%}
+          {%- assign hc_add = hc_shop | append: "/cart/add?id=" | append: hc_vid | append: "&quantity=1" -%}
+          {%- assign hc_n   = hc_n | plus: 1 -%}
+          {%- assign hc_mod = hc_n | modulo: 3 -%}
+          {%- if hc_n > 1 and hc_mod == 1 -%}<!--[if mso]></tr><tr><![endif]-->{%- endif -%}
+          <!--[if mso]><td width="172" valign="top"><![endif]-->
+          <div class="hc-col" style="display:inline-block;width:100%;max-width:170px;vertical-align:top;font-size:14px;line-height:20px;text-align:left;">
+            <div style="padding:6px;">
+              <div class="hc-card" style="background-color:#FFFFFF;border:1px solid #FFFFFF;border-radius:16px;padding:10px;">
+                <div style="height:22px;overflow:hidden;font-size:0;line-height:0;">{% if hc_badge != "" %}<span style="display:inline-block;background-color:{{ hc_red }};border-radius:7px;padding:3px 8px;font-family:{{ hc_font }};font-size:13px;line-height:16px;font-weight:900;color:#FFFFFF;white-space:nowrap;">{{ hc_badge }}</span>{% else %}<span style="display:inline-block;padding:3px 8px;font-family:{{ hc_font }};font-size:13px;line-height:16px;font-weight:900;color:#FFFFFF;">-0%</span>{% endif %}</div>
+                <div class="hc-imgbox" style="margin-top:4px;height:124px;text-align:center;font-size:0;line-height:0;">
+                  <a href="{{ hc_purl }}" target="_blank" style="text-decoration:none;"><img class="hc-img" src="{{ hc_img }}" width="124" alt="{{ hc_alt }}" style="display:inline-block;vertical-align:middle;width:auto;height:auto;max-width:100%;max-height:124px;border:0;outline:none;text-decoration:none;"></a>
+                </div>
+                <div class="hc-title" style="margin-top:10px;height:36px;overflow:hidden;font-family:{{ hc_font }};font-size:13px;line-height:18px;font-weight:500;color:{{ hc_ink }};"><a href="{{ hc_purl }}" target="_blank" style="color:{{ hc_ink }};text-decoration:none;line-height:inherit;">{{ hc_title2 }}</a></div>
+                <div style="margin-top:6px;height:15px;overflow:hidden;white-space:nowrap;font-family:{{ hc_font }};font-size:12px;line-height:15px;font-weight:400;color:#8A9095;">{% if hc_oc > hc_nc %}<span style="text-decoration:line-through;">{{ hc_pf[1] }} {{ hc_currency }}</span>{% else %}<span style="color:#FFFFFF;">{{ hc_pf[0] }} {{ hc_currency }}</span>{% endif %}</div>
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+                  <td valign="top" style="vertical-align:top;padding:7px 4px 0 0;text-align:left;"><div class="hc-price" style="height:22px;overflow:hidden;white-space:nowrap;font-family:{{ hc_font }};font-size:18px;line-height:22px;font-weight:900;color:{% if hc_oc > hc_nc %}{{ hc_red }}{% else %}{{ hc_ink }}{% endif %};">{{ hc_pf[0] }} {{ hc_currency }}</div></td>
+                  <td class="hc-cta-td" width="36" valign="top" align="right" style="width:36px;vertical-align:top;text-align:right;font-size:0;line-height:0;"><a class="hc-cta" href="{{ hc_add }}" target="_blank" title="{{ hc_card_cta }}" style="display:inline-block;padding:8px;background-color:{{ hc_btn }};border-radius:10px;font-size:0;line-height:0;text-decoration:none;"><img src="{{ hc_img_cart }}" width="20" height="20" alt="{{ hc_card_cta }}" style="display:block;width:20px;height:20px;border:0;outline:none;text-decoration:none;"></a></td>
+                </tr></table>
+              </div>
+            </div>
+          </div>
+          <!--[if mso]></td><![endif]-->
+        {%- endfor -%}
+      </div>
+      <!--[if mso]></tr></table><![endif]-->
+    </td>
+  </tr>
+  {%- endfor %}
+  {%- comment -%} --- final --- {%- endcomment %}
+  <tr>
+    <td align="center" style="padding:28px 12px 0 12px;text-align:center;">
+      <!--[if mso]>
+      <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{ hc_cta_url }}" style="height:50px;v-text-anchor:middle;width:290px;" arcsize="20%" stroke="f" fillcolor="#FFFFFF">
+        <w:anchorlock/>
+        <center style="color:{{ hc_teal_txt }};font-family:Arial,sans-serif;font-size:15px;font-weight:bold;">{{ hc_cta_text | upcase }}&nbsp;&#8594;</center>
+      </v:roundrect>
+      <![endif]-->
+      <!--[if !mso]><!-->
+      <a class="hc-btn-main" href="{{ hc_cta_url }}" target="_blank" style="display:inline-block;background-color:#FFFFFF;border-radius:10px;padding:16px 28px;font-family:{{ hc_font }};font-size:16px;line-height:20px;font-weight:900;color:{{ hc_teal_txt }};text-decoration:none;text-transform:uppercase;">{{ hc_cta_text | upcase }}&nbsp;&#8594;</a>
+      <!--<![endif]-->
+    </td>
+  </tr>
+  <tr>
+    <td class="hc-pad" align="left" style="padding:22px 32px 0 32px;text-align:left;font-family:{{ hc_font }};font-size:13px;line-height:19px;font-weight:400;color:{{ hc_white }};">{{ hc_note }}</td>
+  </tr>
+  {%- comment -%} --- crenguța de jos --- {%- endcomment %}
+  <tr>
+    <td style="padding:14px 0 0 0;font-size:0;line-height:0;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td width="62%" align="left" style="width:62%;text-align:left;font-size:0;line-height:0;"><img src="{{ hc_img_branch2 }}" width="372" alt="" style="display:block;width:100%;max-width:372px;height:auto;border:0;outline:none;text-decoration:none;"></td>
+        <td width="38%" style="width:38%;font-size:0;line-height:0;">&nbsp;</td>
+      </tr></table>
+    </td>
+  </tr>
+</table>
