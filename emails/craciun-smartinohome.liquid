@@ -41,6 +41,8 @@
 {%- comment -%} Culori (din creativ) și font {%- endcomment -%}
 {%- assign hc_bg        = "#05B1C0" -%}           {%- comment -%} fundalul emailului {%- endcomment -%}
 {%- assign hc_snow      = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@f0f2ccb54c2b3dc4e4d9854a34f88bc043caebca/emails/assets/craciun-home/snow-bg.png" -%}   {%- comment -%} fulgii de pe fundal; gol = fără {%- endcomment -%}
+{%- comment -%} benzi cu fulgi (imagini) deasupra fiecărei categorii — apar și în Gmail/Outlook pe telefon, unde fundalul nu se vede; gol = fără {%- endcomment -%}
+{%- assign hc_snow_strips = "https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@d4c1e8e9ff15f553c98558c8d523765c3847e5a6/emails/assets/craciun-home/snow-strip-1.png,https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@d4c1e8e9ff15f553c98558c8d523765c3847e5a6/emails/assets/craciun-home/snow-strip-2.png,https://cdn.jsdelivr.net/gh/ConvertMarketing/demo_site@d4c1e8e9ff15f553c98558c8d523765c3847e5a6/emails/assets/craciun-home/snow-strip-3.png" | split: "," -%}
 {%- assign hc_btn       = "#05B1C0" -%}           {%- comment -%} butonul cu coș din card {%- endcomment -%}
 {%- assign hc_white     = "#FFFFFF" -%}
 {%- assign hc_teal_txt  = "#0EA9B6" -%}           {%- comment -%} textul de pe butoanele albe {%- endcomment -%}
@@ -138,9 +140,19 @@ Pernă Moș Crăciun, 40 x 40 cm | https://cdn.shopify.com/s/files/1/1050/9189/1
     {%- if hc_parts.size < 2 -%}{%- continue -%}{%- endif -%}
     {%- assign hc_hdr  = hc_parts[0] | append: " | " | split: "|" -%}
     {%- assign hc_name = hc_hdr[0] | strip -%}
-    {%- assign hc_desc = hc_hdr[1] | strip %}
+    {%- assign hc_desc = hc_hdr[1] | strip -%}
+    {%- assign hc_strip = "" -%}
+    {%- if hc_snow_strips.size > 0 -%}
+      {%- assign hc_si    = forloop.index0 | modulo: hc_snow_strips.size -%}
+      {%- assign hc_strip = hc_snow_strips[hc_si] | strip -%}
+    {%- endif %}
+  {%- if hc_strip != "" %}
   <tr>
-    <td class="hc-pad" align="center" style="padding:30px 16px 0 16px;text-align:center;">
+    <td align="center" style="padding:14px 0 0 0;text-align:center;font-size:0;line-height:0;"><img src="{{ hc_strip }}" width="600" height="75" alt="" style="display:block;width:100%;max-width:600px;height:auto;margin:0 auto;border:0;outline:none;text-decoration:none;"></td>
+  </tr>
+  {%- endif %}
+  <tr>
+    <td class="hc-pad" align="center" style="padding:{% if hc_strip != "" %}4px{% else %}30px{% endif %} 16px 0 16px;text-align:center;">
       <div style="font-family:{{ hc_font }};font-size:24px;line-height:30px;font-weight:700;color:{{ hc_white }};text-transform:uppercase;">{{ hc_name | upcase }}</div>
       <div style="padding-top:2px;font-family:{{ hc_font }};font-size:15px;line-height:22px;font-weight:400;color:{{ hc_white }};">{{ hc_desc }}</div>
     </td>
