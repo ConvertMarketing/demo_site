@@ -8,7 +8,7 @@
   Fundal gri închis ca bannerul, accente turcoaz Smartino și confetti
   auriu (imagini, nu fundal — se văd și în Gmail/Outlook pe telefon).
   0. Bandă turcoaz sub banner: „2–17 ianuarie · Livrare gratuită de la 200 lei”.
-  1. Confetti + introducere + buton „Vezi toate pachetele”.
+  1. Confetti + titlu scurt pe 2 rânduri + o frază + buton „Vezi toate pachetele”.
   2. 4 secțiuni a câte 6 produse (3 pe rând desktop, 2 pe rând mobil):
      Mop + lavete → Capsule pentru rufe → Șervețele umede → Scrub Daddy.
      Card: −X% (sau „Pachet”), poză, brand, titlu, nota cu steluță, preț vechi tăiat,
@@ -30,10 +30,10 @@
 {%- assign dp_title_max = 38 -%}
 
 {%- assign dp_band_text = "<span style='white-space:nowrap;'>2–17 ianuarie</span> · <span style='white-space:nowrap;'>Livrare gratuită de la 200 lei</span>" -%}   {%- comment -%} banda de sub banner; gol = bandă fără text {%- endcomment -%}
-{%- assign dp_kicker    = "Oferta „După Petrecere”" -%}
+{%- assign dp_kicker    = "" -%}   {%- comment -%} rândul mic turcoaz de deasupra titlului; gol = fără {%- endcomment -%}
 {%- assign dp_title_1   = "Petrecerea s-a terminat." -%}
 {%- assign dp_title_2   = "Curățenia vine la pachet." -%}
-{%- assign dp_intro     = "Am pus la un loc produsele de care ai nevoie după sărbători: mop și lavete pentru pardoseli, capsule pentru rufe, șervețele umede și bureți Scrub Daddy. Totul în pachete, ca să faci curat mai repede." -%}
+{%- assign dp_intro     = "Mop, capsule de rufe, șervețele și Scrub Daddy, în pachete." -%}
 {%- assign dp_cta_text  = "Vezi toate pachetele" -%}
 {%- assign dp_cta2_text = "Vezi toate pachetele" -%}
 {%- assign dp_note      = "<strong>Oferta „După Petrecere” este valabilă în perioada 2–17 ianuarie 2027</strong>, pe smartinoshop.ro, în limita stocului disponibil. Livrare gratuită la comenzile de la 200 lei." -%}
@@ -64,7 +64,7 @@
   Notă goală = rândul cu steluța nu apare. În texte NU folosi |.
 {%- endcomment -%}
 {%- capture dp_sec_1 -%}
-Mop + lavete | Pardoseli curate după musafiri, fără găleată și fără efort.
+Mop + lavete | Pardoseli curate după musafiri, fără efort.
 ##
 QuickPick + 3 lavete Bleach Additive | Parex + Sleepy | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/6_09c66914-e106-4896-a22c-b3e0ca129977.png?v=1787923603&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pachet-promo-mop-cu-prindere-rapida-parex-3x-lavete-umede-pentru-curatare-pardoseli-sleepy-easy-clean-bleach-additive | 57529983336829 | 166.99 |  | 5,0 | Pachet
 ##
@@ -80,7 +80,7 @@ Mop Parex + lavete Bleach Additive | Parex + Sleepy | https://cdn.shopify.com/s/
 {%- endcapture -%}
 
 {%- capture dp_sec_2 -%}
-Capsule pentru rufe | Fețele de masă și hainele de petrecere, spălate fără bătăi de cap.
+Capsule pentru rufe | Pentru fețele de masă și hainele de petrecere.
 ##
 Lavandă și Iasomie, 225 capsule | Wash & Free | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/3X-2026-05-29T184854.077.png?v=1780069771&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pachet-promo-wash-free-3x-detergent-capsule-pentru-rufe-lavanda-si-iasomie-225-capsule | 58225626382717 | 159.99 | 189.90 |  | Pachet
 ##
@@ -96,7 +96,7 @@ Universal 75 + Orchid 17 capsule | Wash & Free | https://cdn.shopify.com/s/files
 {%- endcapture -%}
 
 {%- capture dp_sec_3 -%}
-Șervețele umede | Pentru mese, blaturi și orice suprafață lipicioasă.
+Șervețele umede | Pentru mese, blaturi și orice suprafață.
 ##
 12 x șervețele Cherry Blossom | Sleepy Easy Clean | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/PACHETESMARTINOBF_14.png?v=1761780259&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pachet-promo-12-x-servetele-umede-sleepy-easy-clean-multisuprafete-cherry-blossom-100-buc | 57289642869117 | 254.99 | 300.00 |  | Pachet
 ##
@@ -112,7 +112,7 @@ Universal 75 + Orchid 17 capsule | Wash & Free | https://cdn.shopify.com/s/files
 {%- endcapture -%}
 
 {%- capture dp_sec_4 -%}
-Scrub Daddy | Bureți și paste pentru vase, cratițe și pete încăpățânate.
+Scrub Daddy | Pentru vase, cratițe și pete încăpățânate.
 ##
 Scrub Mommy + pastă Tangerine | Scrub Daddy | https://cdn.shopify.com/s/files/1/0834/0688/1063/files/1_2_4722905c-5c7b-4d44-80c8-ffddbda50b46.png?v=1770639154&width=600&height=600&pad_color=ffffff | https://smartinoshop.ro/products/pachet-promo-scrub-daddy-burete-mommy-pink-1-buc-si-pasta-de-curatat-universala | 57799680000381 | 46.36 | 48.80 |  | Pachet
 ##
@@ -135,8 +135,6 @@ Burete Scrub Daddy Original | Scrub Daddy | https://cdn.shopify.com/s/files/1/08
 <style>
   @media only screen and (max-width: 480px) {
     .dp-pad { padding-left: 20px !important; padding-right: 20px !important; }
-    .dp-band { font-size: 12px !important; letter-spacing: 0.6px !important; padding: 11px 10px !important; }
-    .dp-h1 { font-size: 25px !important; line-height: 31px !important; }
     .dp-sec { font-size: 20px !important; line-height: 26px !important; }
     .dp-col { width: 50% !important; max-width: 50% !important; }
     .dp-card { padding: 8px !important; }
@@ -147,7 +145,12 @@ Burete Scrub Daddy Original | Scrub Daddy | https://cdn.shopify.com/s/files/1/08
     .dp-cta-td { width: 34px !important; }
     .dp-btn-main { font-size: 14px !important; padding: 15px 22px !important; }
   }
+  @media only screen and (min-width: 481px) {
+    .dp-h1 { font-size: 28px !important; line-height: 35px !important; }
+  }
   @media only screen and (max-width: 350px) {
+    .dp-h1 { font-size: 20px !important; line-height: 26px !important; }
+    .dp-band { font-size: 10.5px !important; letter-spacing: 0.3px !important; padding: 11px 6px !important; }
     .dp-title { font-size: 11.5px !important; line-height: 17px !important; height: 38px !important; }
     .dp-price { font-size: 14px !important; }
   }
@@ -155,7 +158,7 @@ Burete Scrub Daddy Original | Scrub Daddy | https://cdn.shopify.com/s/files/1/08
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{{ dp_bg }}" style="background-color:{{ dp_bg }};">
   {%- comment -%} --- banda turcoaz de sub banner --- {%- endcomment %}
   <tr>
-    <td class="dp-band" align="center" bgcolor="{{ dp_teal }}" style="background-color:{{ dp_teal }};padding:13px 16px;text-align:center;font-family:{{ dp_font }};font-size:14px;line-height:20px;font-weight:700;letter-spacing:1px;color:#FFFFFF;text-transform:uppercase;">{% if dp_band_text != "" %}{{ dp_band_text }}{% else %}&nbsp;{% endif %}</td>
+    <td class="dp-band" align="center" bgcolor="{{ dp_teal }}" style="background-color:{{ dp_teal }};padding:12px 8px;text-align:center;font-family:{{ dp_font }};font-size:12px;line-height:18px;font-weight:700;letter-spacing:0.6px;color:#FFFFFF;text-transform:uppercase;">{% if dp_band_text != "" %}{{ dp_band_text }}{% else %}&nbsp;{% endif %}</td>
   </tr>
   {%- comment -%} --- confetti + introducere --- {%- endcomment -%}
   {%- if dp_conf_top != "" %}
@@ -164,10 +167,14 @@ Burete Scrub Daddy Original | Scrub Daddy | https://cdn.shopify.com/s/files/1/08
   </tr>
   {%- endif %}
   <tr>
-    <td class="dp-pad" align="center" style="padding:{% if dp_conf_top != "" %}0{% else %}34px{% endif %} 40px 0 40px;text-align:center;">
-      <div style="font-family:{{ dp_font }};font-size:13px;line-height:18px;font-weight:700;letter-spacing:1.5px;color:{{ dp_teal }};text-transform:uppercase;">{{ dp_kicker }}</div>
-      <div class="dp-h1" style="padding-top:8px;font-family:{{ dp_font }};font-size:30px;line-height:37px;font-weight:800;color:{{ dp_white }};">{{ dp_title_1 }}<br><span style="color:{{ dp_teal }};">{{ dp_title_2 }}</span></div>
-      <div style="padding-top:12px;font-family:{{ dp_font }};font-size:15px;line-height:23px;font-weight:400;color:{{ dp_soft }};">{{ dp_intro }}</div>
+    <td class="dp-pad" align="center" style="padding:{% if dp_conf_top != "" %}0{% else %}34px{% endif %} 20px 0 20px;text-align:center;">
+      {%- if dp_kicker != "" %}
+      <div style="padding-bottom:8px;font-family:{{ dp_font }};font-size:13px;line-height:18px;font-weight:700;letter-spacing:1.5px;color:{{ dp_teal }};text-transform:uppercase;">{{ dp_kicker }}</div>
+      {%- endif %}
+      <div class="dp-h1" style="font-family:{{ dp_font }};font-size:22px;line-height:28px;font-weight:800;color:{{ dp_white }};">{{ dp_title_1 }}<br><span style="color:{{ dp_teal }};">{{ dp_title_2 }}</span></div>
+      {%- if dp_intro != "" %}
+      <div style="padding-top:10px;font-family:{{ dp_font }};font-size:15px;line-height:22px;font-weight:400;color:{{ dp_soft }};">{{ dp_intro }}</div>
+      {%- endif %}
     </td>
   </tr>
   <tr>
